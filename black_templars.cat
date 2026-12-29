@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue id="d593-6505-ac34-30ba" name="Black Templars" battleScribeVersion="2.03" gameSystemId="2868-31c0-010f-bc6d" gameSystemRevision="2" library="false" xmlns="http://www.battlescribe.net/schema/catalogueSchema" revision="2">
+<catalogue id="d593-6505-ac34-30ba" name="Black Templars" battleScribeVersion="2.03" gameSystemId="2868-31c0-010f-bc6d" gameSystemRevision="2" library="false" xmlns="http://www.battlescribe.net/schema/catalogueSchema" revision="3">
   <categoryEntries>
     <categoryEntry id="df4b-31d5-2382-86d1" name="Unique: Marshall" hidden="false" />
   </categoryEntries>
@@ -6163,50 +6163,39 @@ Destroy an enemy Psyker, Daemon, or Character this turn.
         </selectionEntry>
       </selectionEntries>
       <selectionEntryGroups>
-        <selectionEntryGroup id="02f5-39ac-5a76-f05e" name="Sword Brethren: Bolt Pistol + Chainsword" hidden="false" collective="false" import="true" defaultSelectionEntryId="fdf6-7895-da46-9df2">
+        <selectionEntryGroup id="02f5-39ac-5a76-f05e" name="Sword Brethren: Bolt Pistol" hidden="false" collective="false" import="true" defaultSelectionEntryId="6ab4-fa42-1f02-09ad">
+          <modifiers>
+            <modifier type="decrement" field="1c69-c45f-c291-7b5c" value="1">
+              <repeats>
+                <repeat field="selections" scope="20a9-9e7c-15de-434d" childId="b268-7958-4bac-0c45" value="1" repeats="1" roundUp="false" shared="true" includeChildSelections="true" includeChildForces="false" />
+              </repeats>
+            </modifier>
+            <modifier type="decrement" field="c7ba-6c25-7bd0-6a16" value="1">
+              <repeats>
+                <repeat field="selections" scope="20a9-9e7c-15de-434d" childId="b268-7958-4bac-0c45" value="1" repeats="1" roundUp="false" shared="true" includeChildSelections="true" includeChildForces="false" />
+              </repeats>
+            </modifier>
+          </modifiers>
           <constraints>
             <constraint id="1c69-c45f-c291-7b5c" type="min" value="5" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
             <constraint id="c7ba-6c25-7bd0-6a16" type="max" value="5" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
           </constraints>
-          <selectionEntries>
-            <selectionEntry id="fdf6-7895-da46-9df2" name="Bolt Pistol + Chainsword" type="upgrade" hidden="false" collective="false" import="true">
-              <entryLinks>
-                <entryLink id="1429-5cf8-de2d-9759" name="Bolt Pistol" targetId="1098-3636-635e-32a8" type="selectionEntry" hidden="false" collective="false" import="true">
-                  <constraints>
-                    <constraint id="5888-22de-730e-95a1" type="min" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                    <constraint id="66f7-b673-ad3a-0122" type="max" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                  </constraints>
-                </entryLink>
-                <entryLink id="ced2-86c3-ebe4-098e" name="Chainsword" targetId="57b8-630e-6c0f-8025" type="selectionEntry" hidden="false" collective="false" import="true">
-                  <constraints>
-                    <constraint id="b8ea-4cf8-b304-8f7f" type="min" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                    <constraint id="e6d7-b01c-f3e1-167f" type="max" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                  </constraints>
-                </entryLink>
-              </entryLinks>
-            </selectionEntry>
-            <selectionEntry id="7b3c-536a-81f4-5dd7" name="Power Sword + Bolt Pistol" type="upgrade" hidden="false" collective="false" import="true">
-              <entryLinks>
-                <entryLink id="e6f7-a3db-b3c4-f267" name="Power Sword" targetId="c719-2f20-9aac-4519" type="selectionEntry" hidden="false" collective="false" import="true">
-                  <constraints>
-                    <constraint id="9b32-27cb-1128-b3aa" type="min" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                    <constraint id="0bff-f7cc-f58a-8d8d" type="max" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                  </constraints>
-                </entryLink>
-                <entryLink id="6510-6095-fd87-d779" name="Bolt Pistol" targetId="1098-3636-635e-32a8" type="selectionEntry" hidden="false" collective="false" import="true">
-                  <constraints>
-                    <constraint id="bc7d-3694-c3aa-3455" type="min" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                    <constraint id="131b-eb82-6da9-253d" type="max" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                  </constraints>
-                </entryLink>
-              </entryLinks>
-            </selectionEntry>
-          </selectionEntries>
           <entryLinks>
-            <entryLink id="e37f-c13b-7697-99c4" name="Limitate (max 1)" targetId="c8f1-dea6-e652-4afd" type="selectionEntryGroup" hidden="false" collective="false" import="true" />
-            <entryLink id="93d9-3bae-3e37-4589" name="Limitate (max 1)" targetId="7e4c-c565-6a3e-c085" type="selectionEntryGroup" hidden="false" collective="false" import="true" />
+            <entryLink id="6ab4-fa42-1f02-09ad" name="Bolt Pistol" targetId="1098-3636-635e-32a8" type="selectionEntry" hidden="false" collective="false" import="true" />
             <entryLink id="c4bf-d7f1-fd54-76df" name="Limitate (max 2)" targetId="06be-e485-f99f-d7b2" type="selectionEntryGroup" hidden="false" collective="false" import="true" />
             <entryLink id="3444-364f-52d1-e2ce" name="Limitate (max 1)" targetId="8167-c55c-6eb4-a36a" type="selectionEntryGroup" hidden="false" collective="false" import="true" />
+          </entryLinks>
+        </selectionEntryGroup>
+        <selectionEntryGroup id="5200-b3ad-1b6a-20bf" name="Sword Brethren: Chainsword" hidden="false" collective="false" import="true" defaultSelectionEntryId="3524-80c8-4418-9dd8">
+          <constraints>
+            <constraint id="32d8-26c5-2238-6010" type="min" value="5" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
+            <constraint id="326e-a7e3-3aa4-0b10" type="max" value="5" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
+          </constraints>
+          <entryLinks>
+            <entryLink id="3524-80c8-4418-9dd8" name="Chainsword" targetId="57b8-630e-6c0f-8025" type="selectionEntry" hidden="false" collective="false" import="true" />
+            <entryLink id="a17a-d0f2-ba22-373e" name="Power Sword" targetId="c719-2f20-9aac-4519" type="selectionEntry" hidden="false" collective="false" import="true" />
+            <entryLink id="8033-9961-e9e3-ec93" name="Limitate (max 1)" targetId="c8f1-dea6-e652-4afd" type="selectionEntryGroup" hidden="false" collective="false" import="true" />
+            <entryLink id="813b-20e0-60dc-30dc" name="Limitate (max 1)" targetId="7e4c-c565-6a3e-c085" type="selectionEntryGroup" hidden="false" collective="false" import="true" />
           </entryLinks>
         </selectionEntryGroup>
       </selectionEntryGroups>
@@ -7164,23 +7153,51 @@ Destroy an enemy Psyker, Daemon, or Character this turn.
         </selectionEntry>
       </selectionEntries>
     </selectionEntryGroup>
+    <selectionEntryGroup id="06be-e485-f99f-d7b2" name="Limitate (max 2)" hidden="false" collective="false" import="true">
+      <constraints>
+        <constraint id="ae76-fd37-587b-a4f1" type="max" value="2" field="selections" scope="20a9-9e7c-15de-434d" shared="true" includeChildSelections="true" includeChildForces="true" />
+      </constraints>
+      <selectionEntries>
+        <selectionEntry id="0c52-0a12-7a71-9ad5" name="Pyre Pistol" type="upgrade" hidden="false" collective="false" import="true">
+          <entryLinks>
+            <entryLink id="1967-c46d-839b-bb69" name="Pyre Pistol" targetId="25cd-507b-02ee-2618" type="selectionEntry" hidden="false" collective="false" import="true">
+              <constraints>
+                <constraint id="6895-d811-7a66-669a" type="min" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
+                <constraint id="8957-06f0-7600-65d3" type="max" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
+              </constraints>
+            </entryLink>
+          </entryLinks>
+        </selectionEntry>
+      </selectionEntries>
+    </selectionEntryGroup>
+    <selectionEntryGroup id="8167-c55c-6eb4-a36a" name="Limitate (max 1)" hidden="false" collective="false" import="true">
+      <constraints>
+        <constraint id="5a87-4a87-1ea4-c3e6" type="max" value="1" field="selections" scope="20a9-9e7c-15de-434d" shared="true" includeChildSelections="true" includeChildForces="true" />
+      </constraints>
+      <selectionEntries>
+        <selectionEntry id="af99-b55e-7e18-c9b8" name="Plasma Pistol" type="upgrade" hidden="false" collective="false" import="true">
+          <entryLinks>
+            <entryLink id="b149-5167-6872-16ff" name="Plasma Pistol" targetId="fc68-b5e4-aef2-8efe" type="selectionEntry" hidden="false" collective="false" import="true">
+              <constraints>
+                <constraint id="2a09-7251-a492-ae0f" type="min" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
+                <constraint id="60c1-9f7f-12c6-b157" type="max" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
+              </constraints>
+            </entryLink>
+          </entryLinks>
+        </selectionEntry>
+      </selectionEntries>
+    </selectionEntryGroup>
     <selectionEntryGroup id="c8f1-dea6-e652-4afd" name="Limitate (max 1)" hidden="false" collective="false" import="true">
       <constraints>
         <constraint id="aefa-b73b-7044-8e42" type="max" value="1" field="selections" scope="20a9-9e7c-15de-434d" shared="true" includeChildSelections="true" includeChildForces="true" />
       </constraints>
       <selectionEntries>
-        <selectionEntry id="d15b-cb77-d2ae-be9b" name="Thunder Hammer + Bolt Pistol" type="upgrade" hidden="false" collective="false" import="true">
+        <selectionEntry id="d34f-9701-4039-0736" name="Thunder Hammer" type="upgrade" hidden="false" collective="false" import="true">
           <entryLinks>
-            <entryLink id="ce42-6ab9-09d7-9653" name="Thunder Hammer" targetId="f91d-3bac-e5e0-b746" type="selectionEntry" hidden="false" collective="false" import="true">
+            <entryLink id="9287-913c-d812-b05a" name="Thunder Hammer" targetId="f91d-3bac-e5e0-b746" type="selectionEntry" hidden="false" collective="false" import="true">
               <constraints>
-                <constraint id="8adb-09ff-0f69-4578" type="min" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                <constraint id="a54f-531c-5504-6e8e" type="max" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-              </constraints>
-            </entryLink>
-            <entryLink id="5f68-ce16-c871-b25a" name="Bolt Pistol" targetId="1098-3636-635e-32a8" type="selectionEntry" hidden="false" collective="false" import="true">
-              <constraints>
-                <constraint id="00db-10f3-6c99-5685" type="min" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                <constraint id="50b3-24b4-21ef-ff73" type="max" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
+                <constraint id="8c29-b25b-594b-9d50" type="min" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
+                <constraint id="0bf6-f119-b0ed-ccad" type="max" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
               </constraints>
             </entryLink>
           </entryLinks>
@@ -7198,52 +7215,6 @@ Destroy an enemy Psyker, Daemon, or Character this turn.
               <constraints>
                 <constraint id="befa-0aaa-85f4-6e94" type="min" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
                 <constraint id="f620-bf26-3d8d-d99a" type="max" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-              </constraints>
-            </entryLink>
-          </entryLinks>
-        </selectionEntry>
-      </selectionEntries>
-    </selectionEntryGroup>
-    <selectionEntryGroup id="06be-e485-f99f-d7b2" name="Limitate (max 2)" hidden="false" collective="false" import="true">
-      <constraints>
-        <constraint id="ae76-fd37-587b-a4f1" type="max" value="2" field="selections" scope="20a9-9e7c-15de-434d" shared="true" includeChildSelections="true" includeChildForces="true" />
-      </constraints>
-      <selectionEntries>
-        <selectionEntry id="a2ed-da93-cd65-9fba" name="Pyre Pistol + Chainsword" type="upgrade" hidden="false" collective="false" import="true">
-          <entryLinks>
-            <entryLink id="858a-3529-8c54-0324" name="Pyre Pistol" targetId="25cd-507b-02ee-2618" type="selectionEntry" hidden="false" collective="false" import="true">
-              <constraints>
-                <constraint id="493c-8243-f4da-0b63" type="min" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                <constraint id="c4f3-373b-5234-fd0e" type="max" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-              </constraints>
-            </entryLink>
-            <entryLink id="b2f9-ebed-db8e-0e0c" name="Chainsword" targetId="57b8-630e-6c0f-8025" type="selectionEntry" hidden="false" collective="false" import="true">
-              <constraints>
-                <constraint id="06d4-1838-b2b8-762c" type="min" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                <constraint id="bb0a-2c3d-05a1-4491" type="max" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-              </constraints>
-            </entryLink>
-          </entryLinks>
-        </selectionEntry>
-      </selectionEntries>
-    </selectionEntryGroup>
-    <selectionEntryGroup id="8167-c55c-6eb4-a36a" name="Limitate (max 1)" hidden="false" collective="false" import="true">
-      <constraints>
-        <constraint id="5a87-4a87-1ea4-c3e6" type="max" value="1" field="selections" scope="20a9-9e7c-15de-434d" shared="true" includeChildSelections="true" includeChildForces="true" />
-      </constraints>
-      <selectionEntries>
-        <selectionEntry id="c35f-bbd7-054e-f40e" name="Plasma Pistol + Chainsword" type="upgrade" hidden="false" collective="false" import="true">
-          <entryLinks>
-            <entryLink id="7683-ae69-b053-2510" name="Plasma Pistol" targetId="fc68-b5e4-aef2-8efe" type="selectionEntry" hidden="false" collective="false" import="true">
-              <constraints>
-                <constraint id="4e80-4004-03ad-0cef" type="min" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                <constraint id="d80c-e711-9367-a528" type="max" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-              </constraints>
-            </entryLink>
-            <entryLink id="66b0-eb44-11f1-500d" name="Chainsword" targetId="57b8-630e-6c0f-8025" type="selectionEntry" hidden="false" collective="false" import="true">
-              <constraints>
-                <constraint id="9bb1-1079-2999-a9d4" type="min" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                <constraint id="c1da-4748-b089-bc4f" type="max" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
               </constraints>
             </entryLink>
           </entryLinks>

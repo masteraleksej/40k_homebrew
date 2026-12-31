@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<gameSystem id="2868-31c0-010f-bc6d" name="Warhammer 40k Homebrew" battleScribeVersion="2.03" xmlns="http://www.battlescribe.net/schema/gameSystemSchema" revision="2">
+<gameSystem id="2868-31c0-010f-bc6d" name="Warhammer 40k Homebrew" battleScribeVersion="2.03" xmlns="http://www.battlescribe.net/schema/gameSystemSchema" revision="1">
   <costTypes>
     <costType id="8be9-6e07-eb49-b892" name="pts" defaultCostLimit="-1" hidden="false" />
   </costTypes>
@@ -294,7 +294,7 @@
       <description>When an Infantry, Beast or Monster model suffers one or more unsaved wounds from a Poison weapon, add a Poison counter next to it. Every time this model activates, in its Command Phase roll a d6. On a 1, 2 or 3 this model suffers a point of damage.</description>
     </rule>
     <rule id="12dc-bfd7-9f98-82b7" name="Precision" hidden="false">
-      <description>After a successful wound roll, the attacking player decides how to allocate the wounds on the target unit. The attacking unit must have line of sight with the selected target.</description>
+      <description>After a successful wound roll, the attacking player decides how to allocate the wounds on the target unit. The attacking model must have line of sight with the selected target.</description>
     </rule>
     <rule id="182b-47af-b475-7a2f" name="Psy Shock" hidden="false">
       <description>On a successful hit, each Psyker model in the target unit must take a Leadership Test. If the test is failed, that model suffers d3 damages.</description>

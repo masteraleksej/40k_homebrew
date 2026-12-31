@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue id="0fcd-37e6-179b-414e" name="Tau Empire" battleScribeVersion="2.03" gameSystemId="2868-31c0-010f-bc6d" gameSystemRevision="1" library="false" xmlns="http://www.battlescribe.net/schema/catalogueSchema" revision="2">
+<catalogue id="0fcd-37e6-179b-414e" name="Tau Empire" battleScribeVersion="2.03" gameSystemId="2868-31c0-010f-bc6d" gameSystemRevision="1" library="false" xmlns="http://www.battlescribe.net/schema/catalogueSchema" revision="3">
   <categoryEntries>
     <categoryEntry id="f0ce-067a-595b-5b0a" name="Drone" hidden="false" />
     <categoryEntry id="de2a-5baa-8184-ebde" name="Ethereal" hidden="false" />
@@ -8834,12 +8834,12 @@ Precision of the Patient Hunter: Ranged weapons equipped have the Sustained Hits
     </selectionEntryGroup>
     <selectionEntryGroup id="32e4-da82-3083-e211" name="Wargear (fino a 2)" hidden="false" collective="false" import="true">
       <constraints>
-        <constraint id="061b-8a45-a972-c805" type="max" value="2" field="selections" scope="e621-805e-d3c7-3fbe" shared="true" includeChildSelections="false" includeChildForces="false" />
+        <constraint id="061b-8a45-a972-c805" type="max" value="2" field="selections" scope="e621-805e-d3c7-3fbe" shared="true" includeChildSelections="true" includeChildForces="true" />
       </constraints>
       <selectionEntries>
         <selectionEntry id="b081-4cdb-0919-710a" name="Scatterfield Coating" type="upgrade" hidden="false" collective="false" import="true">
           <constraints>
-            <constraint id="a466-f335-358a-ed32" type="max" value="1" field="selections" scope="e621-805e-d3c7-3fbe" shared="true" includeChildSelections="false" includeChildForces="false" />
+            <constraint id="a466-f335-358a-ed32" type="max" value="1" field="selections" scope="e621-805e-d3c7-3fbe" shared="true" includeChildSelections="true" includeChildForces="true" />
           </constraints>
           <entryLinks>
             <entryLink id="dc2b-3d92-8a9e-b9e9" name="Scatterfield Coating" targetId="82a7-7f45-3f82-5864" type="selectionEntry" hidden="false" collective="false" import="true">
@@ -8852,7 +8852,7 @@ Precision of the Patient Hunter: Ranged weapons equipped have the Sustained Hits
         </selectionEntry>
         <selectionEntry id="0dff-a5fe-d60d-b14b" name="Flechette airburst catapult" type="upgrade" hidden="false" collective="false" import="true">
           <constraints>
-            <constraint id="6bec-0ec8-0c22-c275" type="max" value="1" field="selections" scope="e621-805e-d3c7-3fbe" shared="true" includeChildSelections="false" includeChildForces="false" />
+            <constraint id="6bec-0ec8-0c22-c275" type="max" value="1" field="selections" scope="e621-805e-d3c7-3fbe" shared="true" includeChildSelections="true" includeChildForces="true" />
           </constraints>
           <entryLinks>
             <entryLink id="6861-0203-8102-c989" name="Flechette airburst catapult" targetId="4c33-cb0c-3e0c-5dc7" type="selectionEntry" hidden="false" collective="false" import="true">
@@ -8865,7 +8865,7 @@ Precision of the Patient Hunter: Ranged weapons equipped have the Sustained Hits
         </selectionEntry>
         <selectionEntry id="3b79-b8f3-6a33-6ee8" name="Targeting Array" type="upgrade" hidden="false" collective="false" import="true">
           <constraints>
-            <constraint id="2e92-1090-2824-705f" type="max" value="1" field="selections" scope="e621-805e-d3c7-3fbe" shared="true" includeChildSelections="false" includeChildForces="false" />
+            <constraint id="2e92-1090-2824-705f" type="max" value="1" field="selections" scope="e621-805e-d3c7-3fbe" shared="true" includeChildSelections="true" includeChildForces="true" />
           </constraints>
           <entryLinks>
             <entryLink id="7ea6-21b6-03ee-d1a5" name="Targeting Array" targetId="3072-035e-885e-12c9" type="selectionEntry" hidden="false" collective="false" import="true">
@@ -8878,7 +8878,7 @@ Precision of the Patient Hunter: Ranged weapons equipped have the Sustained Hits
         </selectionEntry>
         <selectionEntry id="148f-c752-c2e0-2e35" name="Augmented Sensor Suit" type="upgrade" hidden="false" collective="false" import="true">
           <constraints>
-            <constraint id="95ec-449f-3d0b-559a" type="max" value="1" field="selections" scope="e621-805e-d3c7-3fbe" shared="true" includeChildSelections="false" includeChildForces="false" />
+            <constraint id="95ec-449f-3d0b-559a" type="max" value="1" field="selections" scope="e621-805e-d3c7-3fbe" shared="true" includeChildSelections="true" includeChildForces="true" />
           </constraints>
           <entryLinks>
             <entryLink id="cf07-2fb6-ee68-f855" name="Augmented Sensor Suit" targetId="8a0e-a3a6-8c41-edaf" type="selectionEntry" hidden="false" collective="false" import="true">
@@ -8891,7 +8891,7 @@ Precision of the Patient Hunter: Ranged weapons equipped have the Sustained Hits
         </selectionEntry>
         <selectionEntry id="4a71-2cab-7a54-0cc4" name="Assisted Targeting Link" type="upgrade" hidden="false" collective="false" import="true">
           <constraints>
-            <constraint id="d2f8-f611-3041-a0b3" type="max" value="1" field="selections" scope="e621-805e-d3c7-3fbe" shared="true" includeChildSelections="false" includeChildForces="false" />
+            <constraint id="d2f8-f611-3041-a0b3" type="max" value="1" field="selections" scope="e621-805e-d3c7-3fbe" shared="true" includeChildSelections="true" includeChildForces="true" />
           </constraints>
           <entryLinks>
             <entryLink id="af09-2770-08c2-36d9" name="Assisted Targeting Link" targetId="879e-0ac5-ab6e-5691" type="selectionEntry" hidden="false" collective="false" import="true">
@@ -8904,7 +8904,7 @@ Precision of the Patient Hunter: Ranged weapons equipped have the Sustained Hits
         </selectionEntry>
         <selectionEntry id="2ae2-f965-49f2-8664" name="Positional Microthrusters" type="upgrade" hidden="false" collective="false" import="true">
           <constraints>
-            <constraint id="db5d-7070-5650-783d" type="max" value="1" field="selections" scope="e621-805e-d3c7-3fbe" shared="true" includeChildSelections="false" includeChildForces="false" />
+            <constraint id="db5d-7070-5650-783d" type="max" value="1" field="selections" scope="e621-805e-d3c7-3fbe" shared="true" includeChildSelections="true" includeChildForces="true" />
           </constraints>
           <entryLinks>
             <entryLink id="45fe-222a-0acb-65bb" name="Positional Microthrusters" targetId="fb9c-c983-5b0b-fcfb" type="selectionEntry" hidden="false" collective="false" import="true">
@@ -8917,7 +8917,7 @@ Precision of the Patient Hunter: Ranged weapons equipped have the Sustained Hits
         </selectionEntry>
         <selectionEntry id="f958-3589-82c4-7675" name="Decoy Launcher" type="upgrade" hidden="false" collective="false" import="true">
           <constraints>
-            <constraint id="4608-3e0c-a5dc-65e3" type="max" value="1" field="selections" scope="e621-805e-d3c7-3fbe" shared="true" includeChildSelections="false" includeChildForces="false" />
+            <constraint id="4608-3e0c-a5dc-65e3" type="max" value="1" field="selections" scope="e621-805e-d3c7-3fbe" shared="true" includeChildSelections="true" includeChildForces="true" />
           </constraints>
           <entryLinks>
             <entryLink id="8340-3ac4-76f7-6040" name="Decoy Launcher" targetId="61ac-7da5-af51-661f" type="selectionEntry" hidden="false" collective="false" import="true">
@@ -9034,12 +9034,12 @@ Precision of the Patient Hunter: Ranged weapons equipped have the Sustained Hits
     </selectionEntryGroup>
     <selectionEntryGroup id="ab44-c502-1657-8011" name="Wargear (fino a 2)" hidden="false" collective="false" import="true">
       <constraints>
-        <constraint id="f4a0-f425-4393-b3fc" type="max" value="2" field="selections" scope="e861-b96f-484e-8746" shared="true" includeChildSelections="false" includeChildForces="false" />
+        <constraint id="f4a0-f425-4393-b3fc" type="max" value="2" field="selections" scope="e861-b96f-484e-8746" shared="true" includeChildSelections="true" includeChildForces="true" />
       </constraints>
       <selectionEntries>
         <selectionEntry id="e236-3bcd-3153-83ff" name="Scatterfield Coating" type="upgrade" hidden="false" collective="false" import="true">
           <constraints>
-            <constraint id="1ebe-1203-7336-90a9" type="max" value="1" field="selections" scope="e861-b96f-484e-8746" shared="true" includeChildSelections="false" includeChildForces="false" />
+            <constraint id="1ebe-1203-7336-90a9" type="max" value="1" field="selections" scope="e861-b96f-484e-8746" shared="true" includeChildSelections="true" includeChildForces="true" />
           </constraints>
           <entryLinks>
             <entryLink id="53eb-4253-6ed1-0087" name="Scatterfield Coating" targetId="82a7-7f45-3f82-5864" type="selectionEntry" hidden="false" collective="false" import="true">
@@ -9052,7 +9052,7 @@ Precision of the Patient Hunter: Ranged weapons equipped have the Sustained Hits
         </selectionEntry>
         <selectionEntry id="4bad-737e-bb3f-1651" name="Flechette airburst catapult" type="upgrade" hidden="false" collective="false" import="true">
           <constraints>
-            <constraint id="ffbc-1bcf-ff07-5d4b" type="max" value="1" field="selections" scope="e861-b96f-484e-8746" shared="true" includeChildSelections="false" includeChildForces="false" />
+            <constraint id="ffbc-1bcf-ff07-5d4b" type="max" value="1" field="selections" scope="e861-b96f-484e-8746" shared="true" includeChildSelections="true" includeChildForces="true" />
           </constraints>
           <entryLinks>
             <entryLink id="5cbd-842f-5c4d-836e" name="Flechette airburst catapult" targetId="4c33-cb0c-3e0c-5dc7" type="selectionEntry" hidden="false" collective="false" import="true">
@@ -9065,7 +9065,7 @@ Precision of the Patient Hunter: Ranged weapons equipped have the Sustained Hits
         </selectionEntry>
         <selectionEntry id="e4ce-483f-9281-bf88" name="Targeting Array" type="upgrade" hidden="false" collective="false" import="true">
           <constraints>
-            <constraint id="5a35-313d-52b1-1bbc" type="max" value="1" field="selections" scope="e861-b96f-484e-8746" shared="true" includeChildSelections="false" includeChildForces="false" />
+            <constraint id="5a35-313d-52b1-1bbc" type="max" value="1" field="selections" scope="e861-b96f-484e-8746" shared="true" includeChildSelections="true" includeChildForces="true" />
           </constraints>
           <entryLinks>
             <entryLink id="0f6e-d19c-4018-9b32" name="Targeting Array" targetId="3072-035e-885e-12c9" type="selectionEntry" hidden="false" collective="false" import="true">
@@ -9078,7 +9078,7 @@ Precision of the Patient Hunter: Ranged weapons equipped have the Sustained Hits
         </selectionEntry>
         <selectionEntry id="70cd-e10c-2188-ba0f" name="Augmented Sensor Suit" type="upgrade" hidden="false" collective="false" import="true">
           <constraints>
-            <constraint id="236e-54e1-2ebf-3ae7" type="max" value="1" field="selections" scope="e861-b96f-484e-8746" shared="true" includeChildSelections="false" includeChildForces="false" />
+            <constraint id="236e-54e1-2ebf-3ae7" type="max" value="1" field="selections" scope="e861-b96f-484e-8746" shared="true" includeChildSelections="true" includeChildForces="true" />
           </constraints>
           <entryLinks>
             <entryLink id="24cc-05b6-b53c-5b2f" name="Augmented Sensor Suit" targetId="8a0e-a3a6-8c41-edaf" type="selectionEntry" hidden="false" collective="false" import="true">
@@ -9091,7 +9091,7 @@ Precision of the Patient Hunter: Ranged weapons equipped have the Sustained Hits
         </selectionEntry>
         <selectionEntry id="76c7-2f04-16b2-ca78" name="Assisted Targeting Link" type="upgrade" hidden="false" collective="false" import="true">
           <constraints>
-            <constraint id="1e2c-8520-b23e-ae29" type="max" value="1" field="selections" scope="e861-b96f-484e-8746" shared="true" includeChildSelections="false" includeChildForces="false" />
+            <constraint id="1e2c-8520-b23e-ae29" type="max" value="1" field="selections" scope="e861-b96f-484e-8746" shared="true" includeChildSelections="true" includeChildForces="true" />
           </constraints>
           <entryLinks>
             <entryLink id="1249-404c-1d14-8c97" name="Assisted Targeting Link" targetId="879e-0ac5-ab6e-5691" type="selectionEntry" hidden="false" collective="false" import="true">
@@ -9104,7 +9104,7 @@ Precision of the Patient Hunter: Ranged weapons equipped have the Sustained Hits
         </selectionEntry>
         <selectionEntry id="cff9-7de0-ab10-a208" name="Positional Microthrusters" type="upgrade" hidden="false" collective="false" import="true">
           <constraints>
-            <constraint id="76eb-497d-d92b-e975" type="max" value="1" field="selections" scope="e861-b96f-484e-8746" shared="true" includeChildSelections="false" includeChildForces="false" />
+            <constraint id="76eb-497d-d92b-e975" type="max" value="1" field="selections" scope="e861-b96f-484e-8746" shared="true" includeChildSelections="true" includeChildForces="true" />
           </constraints>
           <entryLinks>
             <entryLink id="42f4-c45b-dbc4-bd04" name="Positional Microthrusters" targetId="fb9c-c983-5b0b-fcfb" type="selectionEntry" hidden="false" collective="false" import="true">
@@ -9117,7 +9117,7 @@ Precision of the Patient Hunter: Ranged weapons equipped have the Sustained Hits
         </selectionEntry>
         <selectionEntry id="5d18-854d-c239-16aa" name="Decoy Launcher" type="upgrade" hidden="false" collective="false" import="true">
           <constraints>
-            <constraint id="abf2-517f-035c-2482" type="max" value="1" field="selections" scope="e861-b96f-484e-8746" shared="true" includeChildSelections="false" includeChildForces="false" />
+            <constraint id="abf2-517f-035c-2482" type="max" value="1" field="selections" scope="e861-b96f-484e-8746" shared="true" includeChildSelections="true" includeChildForces="true" />
           </constraints>
           <entryLinks>
             <entryLink id="a1dd-0e6c-9841-39a4" name="Decoy Launcher" targetId="61ac-7da5-af51-661f" type="selectionEntry" hidden="false" collective="false" import="true">
@@ -9216,8 +9216,8 @@ Precision of the Patient Hunter: Ranged weapons equipped have the Sustained Hits
         </modifier>
       </modifiers>
       <constraints>
-        <constraint id="af4a-76f0-0b02-2d8e" type="max" value="3" field="selections" scope="6a9b-7811-9a7b-e4e9" shared="true" includeChildSelections="false" includeChildForces="false" />
-        <constraint id="fd17-fa2d-ffd6-e829" type="max" value="3" field="selections" scope="6a9b-7811-9a7b-e4e9" shared="true" includeChildSelections="false" includeChildForces="false" />
+        <constraint id="af4a-76f0-0b02-2d8e" type="max" value="3" field="selections" scope="6a9b-7811-9a7b-e4e9" shared="true" includeChildSelections="true" includeChildForces="true" />
+        <constraint id="fd17-fa2d-ffd6-e829" type="max" value="3" field="selections" scope="6a9b-7811-9a7b-e4e9" shared="true" includeChildSelections="true" includeChildForces="true" />
       </constraints>
       <selectionEntries>
         <selectionEntry id="88a4-4e80-c101-f605" name="Burst Cannon" type="upgrade" hidden="false" collective="false" import="true">
@@ -9316,13 +9316,13 @@ Precision of the Patient Hunter: Ranged weapons equipped have the Sustained Hits
         </modifier>
       </modifiers>
       <constraints>
-        <constraint id="0e19-03e3-22e4-129c" type="max" value="3" field="selections" scope="6a9b-7811-9a7b-e4e9" shared="true" includeChildSelections="false" includeChildForces="false" />
-        <constraint id="55be-498b-a585-c1a9" type="max" value="3" field="selections" scope="6a9b-7811-9a7b-e4e9" shared="true" includeChildSelections="false" includeChildForces="false" />
+        <constraint id="0e19-03e3-22e4-129c" type="max" value="3" field="selections" scope="6a9b-7811-9a7b-e4e9" shared="true" includeChildSelections="true" includeChildForces="true" />
+        <constraint id="55be-498b-a585-c1a9" type="max" value="3" field="selections" scope="6a9b-7811-9a7b-e4e9" shared="true" includeChildSelections="true" includeChildForces="true" />
       </constraints>
       <selectionEntries>
         <selectionEntry id="461a-47d3-6882-e60d" name="Flechette Pod" type="upgrade" hidden="false" collective="false" import="true">
           <constraints>
-            <constraint id="33b8-21ec-698e-0093" type="max" value="1" field="selections" scope="6a9b-7811-9a7b-e4e9" shared="true" includeChildSelections="false" includeChildForces="false" />
+            <constraint id="33b8-21ec-698e-0093" type="max" value="1" field="selections" scope="6a9b-7811-9a7b-e4e9" shared="true" includeChildSelections="true" includeChildForces="true" />
           </constraints>
           <entryLinks>
             <entryLink id="26b5-13c1-f7f9-b8a0" name="Flechette Pod" targetId="2852-a030-2ef3-09b2" type="selectionEntry" hidden="false" collective="false" import="true">
@@ -9335,7 +9335,7 @@ Precision of the Patient Hunter: Ranged weapons equipped have the Sustained Hits
         </selectionEntry>
         <selectionEntry id="b57b-37c2-227a-246a" name="Velocity Tracker" type="upgrade" hidden="false" collective="false" import="true">
           <constraints>
-            <constraint id="30d7-3e32-0eaf-e738" type="max" value="1" field="selections" scope="6a9b-7811-9a7b-e4e9" shared="true" includeChildSelections="false" includeChildForces="false" />
+            <constraint id="30d7-3e32-0eaf-e738" type="max" value="1" field="selections" scope="6a9b-7811-9a7b-e4e9" shared="true" includeChildSelections="true" includeChildForces="true" />
           </constraints>
           <entryLinks>
             <entryLink id="4e13-85b2-f917-56c5" name="Velocity Tracker" targetId="dbc1-f5fc-242a-5b4f" type="selectionEntry" hidden="false" collective="false" import="true">
@@ -9348,7 +9348,7 @@ Precision of the Patient Hunter: Ranged weapons equipped have the Sustained Hits
         </selectionEntry>
         <selectionEntry id="df60-0d4d-dd6d-8367" name="Target Lock" type="upgrade" hidden="false" collective="false" import="true">
           <constraints>
-            <constraint id="7ea5-bbe7-c4f0-3a1f" type="max" value="1" field="selections" scope="6a9b-7811-9a7b-e4e9" shared="true" includeChildSelections="false" includeChildForces="false" />
+            <constraint id="7ea5-bbe7-c4f0-3a1f" type="max" value="1" field="selections" scope="6a9b-7811-9a7b-e4e9" shared="true" includeChildSelections="true" includeChildForces="true" />
           </constraints>
           <entryLinks>
             <entryLink id="0b64-2294-317f-ce64" name="Target Lock" targetId="171e-c0fd-5b75-7e76" type="selectionEntry" hidden="false" collective="false" import="true">
@@ -9361,7 +9361,7 @@ Precision of the Patient Hunter: Ranged weapons equipped have the Sustained Hits
         </selectionEntry>
         <selectionEntry id="366b-d43b-3712-e66b" name="Shield Generator" type="upgrade" hidden="false" collective="false" import="true">
           <constraints>
-            <constraint id="f1cf-5780-2e28-0c1e" type="max" value="1" field="selections" scope="6a9b-7811-9a7b-e4e9" shared="true" includeChildSelections="false" includeChildForces="false" />
+            <constraint id="f1cf-5780-2e28-0c1e" type="max" value="1" field="selections" scope="6a9b-7811-9a7b-e4e9" shared="true" includeChildSelections="true" includeChildForces="true" />
           </constraints>
           <entryLinks>
             <entryLink id="1cee-39af-a6b9-b0d9" name="Shield Generator" targetId="4077-966a-0ba2-33aa" type="selectionEntry" hidden="false" collective="false" import="true">
@@ -9374,7 +9374,7 @@ Precision of the Patient Hunter: Ranged weapons equipped have the Sustained Hits
         </selectionEntry>
         <selectionEntry id="da93-3e55-a2f5-f590" name="Iridium Armor" type="upgrade" hidden="false" collective="false" import="true">
           <constraints>
-            <constraint id="7d72-69ca-b80c-52e3" type="max" value="1" field="selections" scope="6a9b-7811-9a7b-e4e9" shared="true" includeChildSelections="false" includeChildForces="false" />
+            <constraint id="7d72-69ca-b80c-52e3" type="max" value="1" field="selections" scope="6a9b-7811-9a7b-e4e9" shared="true" includeChildSelections="true" includeChildForces="true" />
           </constraints>
           <entryLinks>
             <entryLink id="f4d6-5d52-55cd-d1e6" name="Iridium Armor" targetId="0e7b-928d-f54f-371e" type="selectionEntry" hidden="false" collective="false" import="true">
@@ -9387,7 +9387,7 @@ Precision of the Patient Hunter: Ranged weapons equipped have the Sustained Hits
         </selectionEntry>
         <selectionEntry id="0b6a-6535-a75f-a894" name="Early Warning Override" type="upgrade" hidden="false" collective="false" import="true">
           <constraints>
-            <constraint id="dd88-4f13-40a9-89d8" type="max" value="1" field="selections" scope="6a9b-7811-9a7b-e4e9" shared="true" includeChildSelections="false" includeChildForces="false" />
+            <constraint id="dd88-4f13-40a9-89d8" type="max" value="1" field="selections" scope="6a9b-7811-9a7b-e4e9" shared="true" includeChildSelections="true" includeChildForces="true" />
           </constraints>
           <entryLinks>
             <entryLink id="53af-6773-ed3d-af11" name="Early Warning Override" targetId="97e7-4e34-b023-0816" type="selectionEntry" hidden="false" collective="false" import="true">
@@ -9400,7 +9400,7 @@ Precision of the Patient Hunter: Ranged weapons equipped have the Sustained Hits
         </selectionEntry>
         <selectionEntry id="8bb0-5808-17c8-aafd" name="Counterfire Defence System" type="upgrade" hidden="false" collective="false" import="true">
           <constraints>
-            <constraint id="25a6-0fb1-018b-3830" type="max" value="1" field="selections" scope="6a9b-7811-9a7b-e4e9" shared="true" includeChildSelections="false" includeChildForces="false" />
+            <constraint id="25a6-0fb1-018b-3830" type="max" value="1" field="selections" scope="6a9b-7811-9a7b-e4e9" shared="true" includeChildSelections="true" includeChildForces="true" />
           </constraints>
           <entryLinks>
             <entryLink id="f618-032b-fbe0-4549" name="Counterfire Defence System" targetId="aa3d-5e0c-6c75-660b" type="selectionEntry" hidden="false" collective="false" import="true">
@@ -9413,7 +9413,7 @@ Precision of the Patient Hunter: Ranged weapons equipped have the Sustained Hits
         </selectionEntry>
         <selectionEntry id="9c54-765d-cdd4-232c" name="Drone Controller" type="upgrade" hidden="false" collective="false" import="true">
           <constraints>
-            <constraint id="37ab-08f7-53d6-6621" type="max" value="1" field="selections" scope="6a9b-7811-9a7b-e4e9" shared="true" includeChildSelections="false" includeChildForces="false" />
+            <constraint id="37ab-08f7-53d6-6621" type="max" value="1" field="selections" scope="6a9b-7811-9a7b-e4e9" shared="true" includeChildSelections="true" includeChildForces="true" />
           </constraints>
           <entryLinks>
             <entryLink id="a619-0a8c-6471-84ef" name="Drone Controller" targetId="c729-6262-8b21-6a30" type="selectionEntry" hidden="false" collective="false" import="true">
@@ -9594,8 +9594,8 @@ Precision of the Patient Hunter: Ranged weapons equipped have the Sustained Hits
         </modifier>
       </modifiers>
       <constraints>
-        <constraint id="47fd-ab29-7239-18ba" type="max" value="3" field="selections" scope="4e40-7e15-c95f-72c6" shared="true" includeChildSelections="false" includeChildForces="false" />
-        <constraint id="518b-b80e-b80e-8cdc" type="max" value="3" field="selections" scope="4e40-7e15-c95f-72c6" shared="true" includeChildSelections="false" includeChildForces="false" />
+        <constraint id="47fd-ab29-7239-18ba" type="max" value="3" field="selections" scope="4e40-7e15-c95f-72c6" shared="true" includeChildSelections="true" includeChildForces="true" />
+        <constraint id="518b-b80e-b80e-8cdc" type="max" value="3" field="selections" scope="4e40-7e15-c95f-72c6" shared="true" includeChildSelections="true" includeChildForces="true" />
       </constraints>
       <selectionEntries>
         <selectionEntry id="6a96-562b-2f7b-4151" name="Burst Cannon" type="upgrade" hidden="false" collective="false" import="true">
@@ -9699,13 +9699,13 @@ Precision of the Patient Hunter: Ranged weapons equipped have the Sustained Hits
         </modifier>
       </modifiers>
       <constraints>
-        <constraint id="f70b-2277-cd4d-9378" type="max" value="3" field="selections" scope="4e40-7e15-c95f-72c6" shared="true" includeChildSelections="false" includeChildForces="false" />
-        <constraint id="e069-e0de-0e60-c17b" type="max" value="3" field="selections" scope="4e40-7e15-c95f-72c6" shared="true" includeChildSelections="false" includeChildForces="false" />
+        <constraint id="f70b-2277-cd4d-9378" type="max" value="3" field="selections" scope="4e40-7e15-c95f-72c6" shared="true" includeChildSelections="true" includeChildForces="true" />
+        <constraint id="e069-e0de-0e60-c17b" type="max" value="3" field="selections" scope="4e40-7e15-c95f-72c6" shared="true" includeChildSelections="true" includeChildForces="true" />
       </constraints>
       <selectionEntries>
         <selectionEntry id="081c-4ec1-a450-7417" name="Flechette Pod" type="upgrade" hidden="false" collective="false" import="true">
           <constraints>
-            <constraint id="6370-22d9-4f12-b839" type="max" value="1" field="selections" scope="4e40-7e15-c95f-72c6" shared="true" includeChildSelections="false" includeChildForces="false" />
+            <constraint id="6370-22d9-4f12-b839" type="max" value="1" field="selections" scope="4e40-7e15-c95f-72c6" shared="true" includeChildSelections="true" includeChildForces="true" />
           </constraints>
           <entryLinks>
             <entryLink id="9ac0-de6c-483b-2c03" name="Flechette Pod" targetId="2852-a030-2ef3-09b2" type="selectionEntry" hidden="false" collective="false" import="true">
@@ -9718,7 +9718,7 @@ Precision of the Patient Hunter: Ranged weapons equipped have the Sustained Hits
         </selectionEntry>
         <selectionEntry id="5f7f-dc48-f8a3-3892" name="Velocity Tracker" type="upgrade" hidden="false" collective="false" import="true">
           <constraints>
-            <constraint id="8fe7-426c-6914-77f0" type="max" value="1" field="selections" scope="4e40-7e15-c95f-72c6" shared="true" includeChildSelections="false" includeChildForces="false" />
+            <constraint id="8fe7-426c-6914-77f0" type="max" value="1" field="selections" scope="4e40-7e15-c95f-72c6" shared="true" includeChildSelections="true" includeChildForces="true" />
           </constraints>
           <entryLinks>
             <entryLink id="6530-9094-49c1-35a5" name="Velocity Tracker" targetId="dbc1-f5fc-242a-5b4f" type="selectionEntry" hidden="false" collective="false" import="true">
@@ -9731,7 +9731,7 @@ Precision of the Patient Hunter: Ranged weapons equipped have the Sustained Hits
         </selectionEntry>
         <selectionEntry id="d617-d769-fb1b-47da" name="Target Lock" type="upgrade" hidden="false" collective="false" import="true">
           <constraints>
-            <constraint id="4b22-ad62-ba71-c81e" type="max" value="1" field="selections" scope="4e40-7e15-c95f-72c6" shared="true" includeChildSelections="false" includeChildForces="false" />
+            <constraint id="4b22-ad62-ba71-c81e" type="max" value="1" field="selections" scope="4e40-7e15-c95f-72c6" shared="true" includeChildSelections="true" includeChildForces="true" />
           </constraints>
           <entryLinks>
             <entryLink id="b7bf-2823-1342-510d" name="Target Lock" targetId="171e-c0fd-5b75-7e76" type="selectionEntry" hidden="false" collective="false" import="true">
@@ -9744,7 +9744,7 @@ Precision of the Patient Hunter: Ranged weapons equipped have the Sustained Hits
         </selectionEntry>
         <selectionEntry id="edc9-f0d6-4d29-f57a" name="Shield Generator" type="upgrade" hidden="false" collective="false" import="true">
           <constraints>
-            <constraint id="378b-0d1c-d091-2a23" type="max" value="1" field="selections" scope="4e40-7e15-c95f-72c6" shared="true" includeChildSelections="false" includeChildForces="false" />
+            <constraint id="378b-0d1c-d091-2a23" type="max" value="1" field="selections" scope="4e40-7e15-c95f-72c6" shared="true" includeChildSelections="true" includeChildForces="true" />
           </constraints>
           <entryLinks>
             <entryLink id="03a6-ed63-1609-2c66" name="Shield Generator" targetId="4077-966a-0ba2-33aa" type="selectionEntry" hidden="false" collective="false" import="true">
@@ -9757,7 +9757,7 @@ Precision of the Patient Hunter: Ranged weapons equipped have the Sustained Hits
         </selectionEntry>
         <selectionEntry id="a8b2-ee1a-61c8-759c" name="Iridium Armor" type="upgrade" hidden="false" collective="false" import="true">
           <constraints>
-            <constraint id="ec3c-dbc7-b4eb-a126" type="max" value="1" field="selections" scope="4e40-7e15-c95f-72c6" shared="true" includeChildSelections="false" includeChildForces="false" />
+            <constraint id="ec3c-dbc7-b4eb-a126" type="max" value="1" field="selections" scope="4e40-7e15-c95f-72c6" shared="true" includeChildSelections="true" includeChildForces="true" />
           </constraints>
           <entryLinks>
             <entryLink id="fe43-dcce-642f-2664" name="Iridium Armor" targetId="0e7b-928d-f54f-371e" type="selectionEntry" hidden="false" collective="false" import="true">
@@ -9770,7 +9770,7 @@ Precision of the Patient Hunter: Ranged weapons equipped have the Sustained Hits
         </selectionEntry>
         <selectionEntry id="74ac-5022-eac9-4706" name="Early Warning Override" type="upgrade" hidden="false" collective="false" import="true">
           <constraints>
-            <constraint id="e3de-5393-dcaa-1ef7" type="max" value="1" field="selections" scope="4e40-7e15-c95f-72c6" shared="true" includeChildSelections="false" includeChildForces="false" />
+            <constraint id="e3de-5393-dcaa-1ef7" type="max" value="1" field="selections" scope="4e40-7e15-c95f-72c6" shared="true" includeChildSelections="true" includeChildForces="true" />
           </constraints>
           <entryLinks>
             <entryLink id="8ee9-3593-2c02-8c19" name="Early Warning Override" targetId="97e7-4e34-b023-0816" type="selectionEntry" hidden="false" collective="false" import="true">
@@ -9783,7 +9783,7 @@ Precision of the Patient Hunter: Ranged weapons equipped have the Sustained Hits
         </selectionEntry>
         <selectionEntry id="43b7-5eea-92e5-ad33" name="Counterfire Defence System" type="upgrade" hidden="false" collective="false" import="true">
           <constraints>
-            <constraint id="3b7e-f2f8-1cca-7aaa" type="max" value="1" field="selections" scope="4e40-7e15-c95f-72c6" shared="true" includeChildSelections="false" includeChildForces="false" />
+            <constraint id="3b7e-f2f8-1cca-7aaa" type="max" value="1" field="selections" scope="4e40-7e15-c95f-72c6" shared="true" includeChildSelections="true" includeChildForces="true" />
           </constraints>
           <entryLinks>
             <entryLink id="005a-1e4f-e494-ed9e" name="Counterfire Defence System" targetId="aa3d-5e0c-6c75-660b" type="selectionEntry" hidden="false" collective="false" import="true">
@@ -9796,7 +9796,7 @@ Precision of the Patient Hunter: Ranged weapons equipped have the Sustained Hits
         </selectionEntry>
         <selectionEntry id="0c73-f899-ac94-464c" name="Drone Controller" type="upgrade" hidden="false" collective="false" import="true">
           <constraints>
-            <constraint id="7d92-d9d1-88a8-b783" type="max" value="1" field="selections" scope="4e40-7e15-c95f-72c6" shared="true" includeChildSelections="false" includeChildForces="false" />
+            <constraint id="7d92-d9d1-88a8-b783" type="max" value="1" field="selections" scope="4e40-7e15-c95f-72c6" shared="true" includeChildSelections="true" includeChildForces="true" />
           </constraints>
           <entryLinks>
             <entryLink id="9154-f96a-24d2-6942" name="Drone Controller" targetId="c729-6262-8b21-6a30" type="selectionEntry" hidden="false" collective="false" import="true">
@@ -9973,7 +9973,7 @@ Precision of the Patient Hunter: Ranged weapons equipped have the Sustained Hits
     </selectionEntryGroup>
     <selectionEntryGroup id="d769-e6d6-7236-ca9a" name="Armi (fino a 6)" hidden="false" collective="false" import="true">
       <constraints>
-        <constraint id="c130-7d5d-fd04-d133" type="max" value="6" field="selections" scope="b7b3-bb95-38ef-e729" shared="true" includeChildSelections="false" includeChildForces="false" />
+        <constraint id="c130-7d5d-fd04-d133" type="max" value="6" field="selections" scope="b7b3-bb95-38ef-e729" shared="true" includeChildSelections="true" includeChildForces="true" />
       </constraints>
       <selectionEntries>
         <selectionEntry id="8188-885d-458a-0cfb" name="Seeker Missile" type="upgrade" hidden="false" collective="false" import="true">
@@ -10096,7 +10096,7 @@ Precision of the Patient Hunter: Ranged weapons equipped have the Sustained Hits
     </selectionEntryGroup>
     <selectionEntryGroup id="e1cd-d54c-d0e1-1cfb" name="Crisis Bodyguard: Armi (fino a 2 per modello)" hidden="false" collective="false" import="true">
       <constraints>
-        <constraint id="bfd1-d9b7-24b1-f202" type="max" value="4" field="selections" scope="5d85-5557-be0b-df30" shared="true" includeChildSelections="false" includeChildForces="false" />
+        <constraint id="bfd1-d9b7-24b1-f202" type="max" value="4" field="selections" scope="5d85-5557-be0b-df30" shared="true" includeChildSelections="true" includeChildForces="true" />
       </constraints>
       <selectionEntries>
         <selectionEntry id="6810-5b48-07eb-47da" name="Burst Cannon" type="upgrade" hidden="false" collective="false" import="true">

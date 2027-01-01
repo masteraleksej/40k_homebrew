@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue id="0fcd-37e6-179b-414e" name="Tau Empire" battleScribeVersion="2.03" gameSystemId="2868-31c0-010f-bc6d" gameSystemRevision="1" library="false" xmlns="http://www.battlescribe.net/schema/catalogueSchema" revision="3">
+<catalogue id="0fcd-37e6-179b-414e" name="Tau Empire" battleScribeVersion="2.03" gameSystemId="2868-31c0-010f-bc6d" gameSystemRevision="2" library="false" xmlns="http://www.battlescribe.net/schema/catalogueSchema" revision="4">
   <categoryEntries>
     <categoryEntry id="f0ce-067a-595b-5b0a" name="Drone" hidden="false" />
     <categoryEntry id="de2a-5baa-8184-ebde" name="Ethereal" hidden="false" />
@@ -5988,20 +5988,20 @@ Precision of the Patient Hunter: Ranged weapons equipped have the Sustained Hits
         </selectionEntry>
         <selectionEntry id="b5bf-0de5-4760-9130" name="Gun Drone" type="model" hidden="false" collective="false" import="true">
           <modifiers>
-            <modifier type="set" field="dcbf-ed20-388a-ab99" value="0">
+            <modifier type="set" field="dcbf-ed20-388a-ab99" value="2">
               <conditions>
                 <condition type="atLeast" value="1" field="selections" scope="b7b3-bb95-38ef-e729" childId="e7ea-5fac-adb8-d56f" shared="true" includeChildSelections="true" includeChildForces="false" />
               </conditions>
             </modifier>
-            <modifier type="set" field="29d4-5bb5-92b1-d05b" value="0">
+            <modifier type="set" field="29d4-5bb5-92b1-d05b" value="2">
               <conditions>
                 <condition type="atLeast" value="1" field="selections" scope="b7b3-bb95-38ef-e729" childId="e7ea-5fac-adb8-d56f" shared="true" includeChildSelections="true" includeChildForces="false" />
               </conditions>
             </modifier>
           </modifiers>
           <constraints>
-            <constraint id="dcbf-ed20-388a-ab99" type="min" value="2" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-            <constraint id="29d4-5bb5-92b1-d05b" type="max" value="2" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
+            <constraint id="dcbf-ed20-388a-ab99" type="min" value="0" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
+            <constraint id="29d4-5bb5-92b1-d05b" type="max" value="0" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
           </constraints>
           <profiles>
             <profile id="46f7-91a7-c31d-dcbd" name="Gun Drone" typeId="6116-d2d4-db54-fcc8" typeName="Model" hidden="false">
@@ -6041,14 +6041,14 @@ Precision of the Patient Hunter: Ranged weapons equipped have the Sustained Hits
             <constraint id="21e4-8e84-09d8-013f" type="max" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
           </constraints>
           <selectionEntries>
-            <selectionEntry id="f259-25f4-d1ac-1189" name="3 models" type="upgrade" hidden="false" collective="false" import="true">
+            <selectionEntry id="f259-25f4-d1ac-1189" name="1 models" type="upgrade" hidden="false" collective="false" import="true">
               <costs>
                 <cost name="pts" typeId="8be9-6e07-eb49-b892" value="130" />
               </costs>
             </selectionEntry>
-            <selectionEntry id="e7ea-5fac-adb8-d56f" name="1 models" type="upgrade" hidden="false" collective="false" import="true">
+            <selectionEntry id="e7ea-5fac-adb8-d56f" name="3 models" type="upgrade" hidden="false" collective="false" import="true">
               <costs>
-                <cost name="pts" typeId="8be9-6e07-eb49-b892" value="100" />
+                <cost name="pts" typeId="8be9-6e07-eb49-b892" value="130" />
               </costs>
             </selectionEntry>
           </selectionEntries>
@@ -7540,14 +7540,18 @@ Precision of the Patient Hunter: Ranged weapons equipped have the Sustained Hits
             <characteristic name="S" typeId="ff89-fb05-f909-1f97">4</characteristic>
             <characteristic name="AP" typeId="47eb-6c12-6ad3-a774">0</characteristic>
             <characteristic name="D" typeId="0426-9f02-a0b5-2035">1</characteristic>
-            <characteristic name="Keywords" typeId="5f87-dcf8-4e88-8d18">Torrent, Ignore Cover, Shredding</characteristic>
+            <characteristic name="Keywords" typeId="5f87-dcf8-4e88-8d18">Torrent, Ignore Cover, Shredding (Infantry)</characteristic>
           </characteristics>
         </profile>
       </profiles>
       <infoLinks>
         <infoLink id="239e-17dc-2b51-ebfe" name="Torrent" targetId="9be3-a777-9b75-68d0" type="rule" hidden="false" />
         <infoLink id="d591-24be-5b7d-ae02" name="Ignore Cover" targetId="c731-bb2a-7805-cbc7" type="rule" hidden="false" />
-        <infoLink id="cc7f-5fc6-43c7-6ce4" name="Shredding" targetId="7d7f-bcb5-c09d-fb95" type="rule" hidden="false" />
+        <infoLink id="cc7f-5fc6-43c7-6ce4" name="Shredding" targetId="7d7f-bcb5-c09d-fb95" type="rule" hidden="false">
+          <modifiers>
+            <modifier type="set" field="name" value="Shredding (Infantry)" />
+          </modifiers>
+        </infoLink>
       </infoLinks>
     </selectionEntry>
     <selectionEntry id="7786-505d-4c49-08ab" name="XV15 Stealth Team" type="unit" hidden="false" collective="false" import="true">
@@ -7641,7 +7645,7 @@ Precision of the Patient Hunter: Ranged weapons equipped have the Sustained Hits
             <categoryLink id="c4d3-f700-6702-e758" name="Battlesuit" targetId="10fa-f71b-6758-9ade" primary="false" hidden="false" />
           </categoryLinks>
           <selectionEntryGroups>
-            <selectionEntryGroup id="1849-a766-1b29-da10" name="Optional Flechette Pod / Velocity Tracker / Target Lock / Shield Generator / Iridium Armor / Early Warning Override / Counterfire Defence System / Drone Controller" hidden="false" collective="false" import="true">
+            <selectionEntryGroup id="1849-a766-1b29-da10" name="Optional Flechette Pod / Velocity Tracker / Target Lock / Shield Generator / Early Warning Override / Counterfire Defence System / Drone Controller" hidden="false" collective="false" import="true">
               <constraints>
                 <constraint id="e926-1f81-fbf0-3712" type="max" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
               </constraints>
@@ -7650,7 +7654,6 @@ Precision of the Patient Hunter: Ranged weapons equipped have the Sustained Hits
                 <entryLink id="dfdd-304e-2b0a-68e1" name="Velocity Tracker" targetId="dbc1-f5fc-242a-5b4f" type="selectionEntry" hidden="false" collective="false" import="true" />
                 <entryLink id="8528-7baa-7a99-1559" name="Target Lock" targetId="171e-c0fd-5b75-7e76" type="selectionEntry" hidden="false" collective="false" import="true" />
                 <entryLink id="a163-1656-e543-1125" name="Shield Generator" targetId="4077-966a-0ba2-33aa" type="selectionEntry" hidden="false" collective="false" import="true" />
-                <entryLink id="f8c0-dc61-6f47-468d" name="Iridium Armor" targetId="0e7b-928d-f54f-371e" type="selectionEntry" hidden="false" collective="false" import="true" />
                 <entryLink id="0f52-9c20-ea35-aab2" name="Early Warning Override" targetId="97e7-4e34-b023-0816" type="selectionEntry" hidden="false" collective="false" import="true" />
                 <entryLink id="40f4-9a49-bdb5-fc19" name="Counterfire Defence System" targetId="aa3d-5e0c-6c75-660b" type="selectionEntry" hidden="false" collective="false" import="true" />
                 <entryLink id="2947-2781-212d-8957" name="Drone Controller" targetId="c729-6262-8b21-6a30" type="selectionEntry" hidden="false" collective="false" import="true" />
@@ -8113,241 +8116,46 @@ Precision of the Patient Hunter: Ranged weapons equipped have the Sustained Hits
             <categoryLink id="2171-aa6d-ab59-7ef4" name="Battlesuit" targetId="10fa-f71b-6758-9ade" primary="false" hidden="false" />
           </categoryLinks>
           <selectionEntryGroups>
-            <selectionEntryGroup id="80a4-c72d-16db-0413" name="Burst Cannon + Burst Cannon" hidden="false" collective="false" import="true" defaultSelectionEntryId="0097-e73a-16c1-5f81">
+            <selectionEntryGroup id="80a4-c72d-16db-0413" name="Burst Cannon" hidden="false" collective="false" import="true" defaultSelectionEntryId="b301-881b-2227-9750">
               <constraints>
                 <constraint id="540a-c669-e992-f29e" type="min" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
                 <constraint id="a6af-eae3-b006-4b4f" type="max" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
               </constraints>
-              <selectionEntries>
-                <selectionEntry id="0097-e73a-16c1-5f81" name="2x Burst Cannon" type="upgrade" hidden="false" collective="false" import="true">
-                  <entryLinks>
-                    <entryLink id="ebcf-ff7a-d248-81da" name="Burst Cannon" targetId="e2a0-7335-da0c-777f" type="selectionEntry" hidden="false" collective="false" import="true">
-                      <constraints>
-                        <constraint id="0dfc-13cc-0153-f779" type="min" value="2" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                        <constraint id="39a6-9acf-4b63-8a74" type="max" value="2" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                      </constraints>
-                    </entryLink>
-                  </entryLinks>
-                </selectionEntry>
-                <selectionEntry id="a46d-6022-092c-1e00" name="Burst Cannon + Flamer" type="upgrade" hidden="false" collective="false" import="true">
-                  <entryLinks>
-                    <entryLink id="d924-1a84-35c7-3749" name="Burst Cannon" targetId="e2a0-7335-da0c-777f" type="selectionEntry" hidden="false" collective="false" import="true">
-                      <constraints>
-                        <constraint id="142b-736d-4acb-426b" type="min" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                        <constraint id="bd80-3e85-c3ed-03f3" type="max" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                      </constraints>
-                    </entryLink>
-                    <entryLink id="735c-7a1d-6143-1a52" name="Flamer" targetId="e205-42c7-01aa-775b" type="selectionEntry" hidden="false" collective="false" import="true">
-                      <constraints>
-                        <constraint id="3b71-ae3d-b3a4-fc1a" type="min" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                        <constraint id="7dc2-8662-d8ae-ac30" type="max" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                      </constraints>
-                    </entryLink>
-                  </entryLinks>
-                </selectionEntry>
-                <selectionEntry id="65d5-e105-6509-82ef" name="Burst Cannon + Missile Pod" type="upgrade" hidden="false" collective="false" import="true">
-                  <entryLinks>
-                    <entryLink id="918d-99fa-f882-8e3c" name="Burst Cannon" targetId="e2a0-7335-da0c-777f" type="selectionEntry" hidden="false" collective="false" import="true">
-                      <constraints>
-                        <constraint id="d0c3-a128-4820-b38a" type="min" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                        <constraint id="3656-0ba4-c927-69c2" type="max" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                      </constraints>
-                    </entryLink>
-                    <entryLink id="c3b3-e2ec-cf62-002c" name="Missile Pod" targetId="db7b-7445-6c78-1bc5" type="selectionEntry" hidden="false" collective="false" import="true">
-                      <constraints>
-                        <constraint id="dfd2-bbc4-f52d-2bfa" type="min" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                        <constraint id="1dfc-5a99-84c3-c9fe" type="max" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                      </constraints>
-                    </entryLink>
-                  </entryLinks>
-                </selectionEntry>
-                <selectionEntry id="3c14-bab3-a37c-384f" name="Burst Cannon + Plasma Rifle" type="upgrade" hidden="false" collective="false" import="true">
-                  <entryLinks>
-                    <entryLink id="43d1-9fd1-fc5e-52d9" name="Burst Cannon" targetId="e2a0-7335-da0c-777f" type="selectionEntry" hidden="false" collective="false" import="true">
-                      <constraints>
-                        <constraint id="3588-51aa-2a21-e10d" type="min" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                        <constraint id="7d98-8a6c-0fbd-327f" type="max" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                      </constraints>
-                    </entryLink>
-                    <entryLink id="0a9c-9449-5fe9-74bd" name="Plasma Rifle" targetId="bc8e-0315-d1c2-ee18" type="selectionEntry" hidden="false" collective="false" import="true">
-                      <constraints>
-                        <constraint id="18a2-7a04-0840-7929" type="min" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                        <constraint id="dd87-bd28-ad3f-ab10" type="max" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                      </constraints>
-                    </entryLink>
-                  </entryLinks>
-                </selectionEntry>
-                <selectionEntry id="9de6-eb42-01b6-ed3d" name="Burst Cannon + Fusion Blaster" type="upgrade" hidden="false" collective="false" import="true">
-                  <entryLinks>
-                    <entryLink id="75c8-dd32-9e56-9dfa" name="Burst Cannon" targetId="e2a0-7335-da0c-777f" type="selectionEntry" hidden="false" collective="false" import="true">
-                      <constraints>
-                        <constraint id="3a7e-8943-1119-6a4f" type="min" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                        <constraint id="b51a-c32c-3764-2333" type="max" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                      </constraints>
-                    </entryLink>
-                    <entryLink id="0cd3-258e-ba28-d00a" name="Fusion Blaster" targetId="2ddc-ab79-3996-41c7" type="selectionEntry" hidden="false" collective="false" import="true">
-                      <constraints>
-                        <constraint id="14cf-54d7-2b58-2ef1" type="min" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                        <constraint id="675b-3e5c-447c-439b" type="max" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                      </constraints>
-                    </entryLink>
-                  </entryLinks>
-                </selectionEntry>
-                <selectionEntry id="0055-2c63-4e06-b1b7" name="2x Flamer" type="upgrade" hidden="false" collective="false" import="true">
-                  <entryLinks>
-                    <entryLink id="9738-da30-44f0-167b" name="Flamer" targetId="e205-42c7-01aa-775b" type="selectionEntry" hidden="false" collective="false" import="true">
-                      <constraints>
-                        <constraint id="83a6-0a9d-d663-4f25" type="min" value="2" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                        <constraint id="2eff-5b8f-f94f-3c41" type="max" value="2" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                      </constraints>
-                    </entryLink>
-                  </entryLinks>
-                </selectionEntry>
-                <selectionEntry id="b458-6f4f-5322-eb80" name="Flamer + Missile Pod" type="upgrade" hidden="false" collective="false" import="true">
-                  <entryLinks>
-                    <entryLink id="aca0-f09d-f0a1-315f" name="Flamer" targetId="e205-42c7-01aa-775b" type="selectionEntry" hidden="false" collective="false" import="true">
-                      <constraints>
-                        <constraint id="2543-abbb-9b91-aed0" type="min" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                        <constraint id="a5d2-f6cc-3b3c-195f" type="max" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                      </constraints>
-                    </entryLink>
-                    <entryLink id="bdcd-fdd4-b2f9-39f3" name="Missile Pod" targetId="db7b-7445-6c78-1bc5" type="selectionEntry" hidden="false" collective="false" import="true">
-                      <constraints>
-                        <constraint id="f24c-1f60-8804-e5ed" type="min" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                        <constraint id="858b-c01e-789a-3400" type="max" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                      </constraints>
-                    </entryLink>
-                  </entryLinks>
-                </selectionEntry>
-                <selectionEntry id="24f7-c767-8620-9d8f" name="Flamer + Plasma Rifle" type="upgrade" hidden="false" collective="false" import="true">
-                  <entryLinks>
-                    <entryLink id="1111-7e9d-95f2-297b" name="Flamer" targetId="e205-42c7-01aa-775b" type="selectionEntry" hidden="false" collective="false" import="true">
-                      <constraints>
-                        <constraint id="f8b8-1b26-70b4-7870" type="min" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                        <constraint id="b48b-17d4-a133-3662" type="max" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                      </constraints>
-                    </entryLink>
-                    <entryLink id="b8ab-edc8-0ed0-be5e" name="Plasma Rifle" targetId="bc8e-0315-d1c2-ee18" type="selectionEntry" hidden="false" collective="false" import="true">
-                      <constraints>
-                        <constraint id="ebd3-ed8e-dd35-3b9a" type="min" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                        <constraint id="ecee-b4d4-c553-96f1" type="max" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                      </constraints>
-                    </entryLink>
-                  </entryLinks>
-                </selectionEntry>
-                <selectionEntry id="9e7e-3fa2-850a-328f" name="Flamer + Fusion Blaster" type="upgrade" hidden="false" collective="false" import="true">
-                  <entryLinks>
-                    <entryLink id="4df5-f923-0464-0659" name="Flamer" targetId="e205-42c7-01aa-775b" type="selectionEntry" hidden="false" collective="false" import="true">
-                      <constraints>
-                        <constraint id="2c2f-8108-f188-dc92" type="min" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                        <constraint id="80d1-a91c-1fe8-186e" type="max" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                      </constraints>
-                    </entryLink>
-                    <entryLink id="4964-41d6-e775-3d40" name="Fusion Blaster" targetId="2ddc-ab79-3996-41c7" type="selectionEntry" hidden="false" collective="false" import="true">
-                      <constraints>
-                        <constraint id="feb6-becc-54cb-c836" type="min" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                        <constraint id="850f-657f-e887-2b97" type="max" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                      </constraints>
-                    </entryLink>
-                  </entryLinks>
-                </selectionEntry>
-                <selectionEntry id="fbb7-a77b-9707-24fd" name="2x Missile Pod" type="upgrade" hidden="false" collective="false" import="true">
-                  <entryLinks>
-                    <entryLink id="7a40-e4e7-06d3-5302" name="Missile Pod" targetId="db7b-7445-6c78-1bc5" type="selectionEntry" hidden="false" collective="false" import="true">
-                      <constraints>
-                        <constraint id="a73f-9ceb-5014-f8c9" type="min" value="2" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                        <constraint id="8da8-cfb5-c1b2-dcd2" type="max" value="2" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                      </constraints>
-                    </entryLink>
-                  </entryLinks>
-                </selectionEntry>
-                <selectionEntry id="3573-d6ee-27b1-c63a" name="Missile Pod + Plasma Rifle" type="upgrade" hidden="false" collective="false" import="true">
-                  <entryLinks>
-                    <entryLink id="6d49-b8ab-bbdb-f890" name="Missile Pod" targetId="db7b-7445-6c78-1bc5" type="selectionEntry" hidden="false" collective="false" import="true">
-                      <constraints>
-                        <constraint id="3243-ded8-5672-e947" type="min" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                        <constraint id="b45f-0d6f-c7cf-2e62" type="max" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                      </constraints>
-                    </entryLink>
-                    <entryLink id="af52-dbbd-f760-16c8" name="Plasma Rifle" targetId="bc8e-0315-d1c2-ee18" type="selectionEntry" hidden="false" collective="false" import="true">
-                      <constraints>
-                        <constraint id="6cfc-d6ef-f40f-880e" type="min" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                        <constraint id="5c18-ecb7-2c92-2aae" type="max" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                      </constraints>
-                    </entryLink>
-                  </entryLinks>
-                </selectionEntry>
-                <selectionEntry id="e490-8ff8-821e-ebba" name="Missile Pod + Fusion Blaster" type="upgrade" hidden="false" collective="false" import="true">
-                  <entryLinks>
-                    <entryLink id="c384-d9d7-1f7e-9344" name="Missile Pod" targetId="db7b-7445-6c78-1bc5" type="selectionEntry" hidden="false" collective="false" import="true">
-                      <constraints>
-                        <constraint id="f2dd-cd12-0811-a6c4" type="min" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                        <constraint id="8de7-1275-7c93-6830" type="max" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                      </constraints>
-                    </entryLink>
-                    <entryLink id="ad04-f9ab-749a-d4fb" name="Fusion Blaster" targetId="2ddc-ab79-3996-41c7" type="selectionEntry" hidden="false" collective="false" import="true">
-                      <constraints>
-                        <constraint id="e137-456a-f37f-1b6f" type="min" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                        <constraint id="a263-b642-9e48-6288" type="max" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                      </constraints>
-                    </entryLink>
-                  </entryLinks>
-                </selectionEntry>
-                <selectionEntry id="f4c5-470a-1fa3-2b31" name="2x Plasma Rifle" type="upgrade" hidden="false" collective="false" import="true">
-                  <entryLinks>
-                    <entryLink id="bf95-05d4-75cc-cc58" name="Plasma Rifle" targetId="bc8e-0315-d1c2-ee18" type="selectionEntry" hidden="false" collective="false" import="true">
-                      <constraints>
-                        <constraint id="450b-d85d-27dd-8348" type="min" value="2" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                        <constraint id="6dba-49da-8903-6785" type="max" value="2" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                      </constraints>
-                    </entryLink>
-                  </entryLinks>
-                </selectionEntry>
-                <selectionEntry id="2802-8717-9c71-5a38" name="Plasma Rifle + Fusion Blaster" type="upgrade" hidden="false" collective="false" import="true">
-                  <entryLinks>
-                    <entryLink id="13c8-fb61-17fa-7623" name="Plasma Rifle" targetId="bc8e-0315-d1c2-ee18" type="selectionEntry" hidden="false" collective="false" import="true">
-                      <constraints>
-                        <constraint id="4904-dd54-f19a-afb1" type="min" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                        <constraint id="1d33-c1a9-1b47-ccca" type="max" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                      </constraints>
-                    </entryLink>
-                    <entryLink id="137e-452c-e58f-8b1e" name="Fusion Blaster" targetId="2ddc-ab79-3996-41c7" type="selectionEntry" hidden="false" collective="false" import="true">
-                      <constraints>
-                        <constraint id="eb18-5c1c-2dc3-74cc" type="min" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                        <constraint id="76a9-f9dd-29e6-9d69" type="max" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                      </constraints>
-                    </entryLink>
-                  </entryLinks>
-                </selectionEntry>
-                <selectionEntry id="9281-9517-62af-f0c6" name="2x Fusion Blaster" type="upgrade" hidden="false" collective="false" import="true">
-                  <entryLinks>
-                    <entryLink id="fd09-37ff-ed37-3e25" name="Fusion Blaster" targetId="2ddc-ab79-3996-41c7" type="selectionEntry" hidden="false" collective="false" import="true">
-                      <constraints>
-                        <constraint id="ad36-b9c4-a662-dfd4" type="min" value="2" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                        <constraint id="0b14-b987-7bfb-e175" type="max" value="2" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                      </constraints>
-                    </entryLink>
-                  </entryLinks>
-                </selectionEntry>
-              </selectionEntries>
               <entryLinks>
+                <entryLink id="b301-881b-2227-9750" name="Burst Cannon" targetId="e2a0-7335-da0c-777f" type="selectionEntry" hidden="false" collective="false" import="true" />
+                <entryLink id="69c4-0add-7ce3-de27" name="Flamer" targetId="e205-42c7-01aa-775b" type="selectionEntry" hidden="false" collective="false" import="true" />
+                <entryLink id="222b-e362-3e6d-d110" name="Missile Pod" targetId="db7b-7445-6c78-1bc5" type="selectionEntry" hidden="false" collective="false" import="true" />
+                <entryLink id="4241-23d0-d59e-2ba7" name="Plasma Rifle" targetId="bc8e-0315-d1c2-ee18" type="selectionEntry" hidden="false" collective="false" import="true" />
+                <entryLink id="1cf5-e5e3-a766-07ea" name="Fusion Blaster" targetId="2ddc-ab79-3996-41c7" type="selectionEntry" hidden="false" collective="false" import="true" />
                 <entryLink id="ef18-5c41-8506-f19e" name="Thermoneutronic Projector" targetId="1a02-9ac6-29dd-15ef" type="selectionEntry" hidden="false" collective="false" import="true" />
                 <entryLink id="76bd-4041-075a-1781" name="Fusion Blades" targetId="f57f-e332-5c1b-b1e8" type="selectionEntry" hidden="false" collective="false" import="true" />
               </entryLinks>
             </selectionEntryGroup>
-            <selectionEntryGroup id="9da6-8cdf-75eb-08fd" name="Optional Flechette Pod / Velocity Tracker / Target Lock / Shield Generator / Iridium Armor / Early Warning Override / Counterfire Defence System / Drone Controller" hidden="false" collective="false" import="true">
+            <selectionEntryGroup id="9da6-8cdf-75eb-08fd" name="Optional Burst Cannon / Flamer / Missile Pod / Plasma Rifle / Fusion Blaster" hidden="false" collective="false" import="true">
               <constraints>
                 <constraint id="5169-5364-7c5c-d6a9" type="max" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
               </constraints>
               <entryLinks>
-                <entryLink id="2ae8-7c1d-03f3-4402" name="Flechette Pod" targetId="2852-a030-2ef3-09b2" type="selectionEntry" hidden="false" collective="false" import="true" />
-                <entryLink id="e3f3-7ff1-7c39-a747" name="Velocity Tracker" targetId="dbc1-f5fc-242a-5b4f" type="selectionEntry" hidden="false" collective="false" import="true" />
-                <entryLink id="cfb0-9ee4-eece-bfc7" name="Target Lock" targetId="171e-c0fd-5b75-7e76" type="selectionEntry" hidden="false" collective="false" import="true" />
-                <entryLink id="87bb-4f05-b757-7a84" name="Shield Generator" targetId="4077-966a-0ba2-33aa" type="selectionEntry" hidden="false" collective="false" import="true" />
-                <entryLink id="2652-4354-864c-1691" name="Iridium Armor" targetId="0e7b-928d-f54f-371e" type="selectionEntry" hidden="false" collective="false" import="true" />
-                <entryLink id="05e2-b459-1adb-feee" name="Early Warning Override" targetId="97e7-4e34-b023-0816" type="selectionEntry" hidden="false" collective="false" import="true" />
-                <entryLink id="72e5-554d-48fa-5908" name="Counterfire Defence System" targetId="aa3d-5e0c-6c75-660b" type="selectionEntry" hidden="false" collective="false" import="true" />
-                <entryLink id="e18c-d177-1e3f-8ad2" name="Drone Controller" targetId="c729-6262-8b21-6a30" type="selectionEntry" hidden="false" collective="false" import="true" />
+                <entryLink id="e03b-f3a5-9535-b0b0" name="Burst Cannon" targetId="e2a0-7335-da0c-777f" type="selectionEntry" hidden="false" collective="false" import="true" />
+                <entryLink id="f14c-4020-5aca-0c88" name="Flamer" targetId="e205-42c7-01aa-775b" type="selectionEntry" hidden="false" collective="false" import="true" />
+                <entryLink id="ba78-15f7-9460-1444" name="Missile Pod" targetId="db7b-7445-6c78-1bc5" type="selectionEntry" hidden="false" collective="false" import="true" />
+                <entryLink id="97c8-6512-7e45-f25e" name="Plasma Rifle" targetId="bc8e-0315-d1c2-ee18" type="selectionEntry" hidden="false" collective="false" import="true" />
+                <entryLink id="ee96-12c0-0c76-ecd5" name="Fusion Blaster" targetId="2ddc-ab79-3996-41c7" type="selectionEntry" hidden="false" collective="false" import="true" />
+              </entryLinks>
+            </selectionEntryGroup>
+            <selectionEntryGroup id="20a6-8bd1-d3fa-b9da" name="Optional Flechette Pod / Velocity Tracker / Target Lock / Shield Generator / Iridium Armor / Early Warning Override / Counterfire Defence System / Drone Controller" hidden="false" collective="false" import="true">
+              <constraints>
+                <constraint id="5f2f-dd1b-c249-608b" type="max" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
+              </constraints>
+              <entryLinks>
+                <entryLink id="5bed-9fcc-65f4-393a" name="Flechette Pod" targetId="2852-a030-2ef3-09b2" type="selectionEntry" hidden="false" collective="false" import="true" />
+                <entryLink id="4809-0780-eec7-f97b" name="Velocity Tracker" targetId="dbc1-f5fc-242a-5b4f" type="selectionEntry" hidden="false" collective="false" import="true" />
+                <entryLink id="0fec-db53-8c3e-acad" name="Target Lock" targetId="171e-c0fd-5b75-7e76" type="selectionEntry" hidden="false" collective="false" import="true" />
+                <entryLink id="5706-7b7e-1426-d836" name="Shield Generator" targetId="4077-966a-0ba2-33aa" type="selectionEntry" hidden="false" collective="false" import="true" />
+                <entryLink id="9213-db67-e9f5-c175" name="Iridium Armor" targetId="0e7b-928d-f54f-371e" type="selectionEntry" hidden="false" collective="false" import="true" />
+                <entryLink id="8b80-7f1a-cb24-e7d6" name="Early Warning Override" targetId="97e7-4e34-b023-0816" type="selectionEntry" hidden="false" collective="false" import="true" />
+                <entryLink id="4d93-a61c-5199-516f" name="Counterfire Defence System" targetId="aa3d-5e0c-6c75-660b" type="selectionEntry" hidden="false" collective="false" import="true" />
+                <entryLink id="f686-a961-c504-60a6" name="Drone Controller" targetId="c729-6262-8b21-6a30" type="selectionEntry" hidden="false" collective="false" import="true" />
               </entryLinks>
             </selectionEntryGroup>
             <selectionEntryGroup id="c338-4aba-d96c-632c" name="Enhancements" hidden="false" collective="false" import="true">
@@ -8483,237 +8291,44 @@ Precision of the Patient Hunter: Ranged weapons equipped have the Sustained Hits
             </selectionEntry>
           </selectionEntries>
         </selectionEntryGroup>
-        <selectionEntryGroup id="7ff3-c4f8-1914-2170" name="Crisis Shas'ui: Burst Cannon + Burst Cannon" hidden="false" collective="false" import="true" defaultSelectionEntryId="2660-a4da-72dd-3fdf">
+        <selectionEntryGroup id="7ff3-c4f8-1914-2170" name="Crisis Shas'ui: Burst Cannon" hidden="false" collective="false" import="true" defaultSelectionEntryId="4b14-9640-3f6c-a8a6">
           <constraints>
             <constraint id="d214-14cd-3a34-ce3b" type="min" value="2" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
             <constraint id="9013-55d5-b6f9-de21" type="max" value="2" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
           </constraints>
-          <selectionEntries>
-            <selectionEntry id="2660-a4da-72dd-3fdf" name="2x Burst Cannon" type="upgrade" hidden="false" collective="false" import="true">
-              <entryLinks>
-                <entryLink id="f164-dc75-844d-924f" name="Burst Cannon" targetId="e2a0-7335-da0c-777f" type="selectionEntry" hidden="false" collective="false" import="true">
-                  <constraints>
-                    <constraint id="4160-0097-ddf2-e9e7" type="min" value="2" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                    <constraint id="d8ef-b554-6b1b-4a69" type="max" value="2" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                  </constraints>
-                </entryLink>
-              </entryLinks>
-            </selectionEntry>
-            <selectionEntry id="e065-ffe6-9e4f-015c" name="Burst Cannon + Flamer" type="upgrade" hidden="false" collective="false" import="true">
-              <entryLinks>
-                <entryLink id="0d26-c324-13df-cb52" name="Burst Cannon" targetId="e2a0-7335-da0c-777f" type="selectionEntry" hidden="false" collective="false" import="true">
-                  <constraints>
-                    <constraint id="b873-c929-11ee-eade" type="min" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                    <constraint id="f472-f25a-c1b2-a224" type="max" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                  </constraints>
-                </entryLink>
-                <entryLink id="19a6-bb83-e4df-efd8" name="Flamer" targetId="e205-42c7-01aa-775b" type="selectionEntry" hidden="false" collective="false" import="true">
-                  <constraints>
-                    <constraint id="bb5f-de65-9242-284b" type="min" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                    <constraint id="cbed-0275-96ba-0dd8" type="max" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                  </constraints>
-                </entryLink>
-              </entryLinks>
-            </selectionEntry>
-            <selectionEntry id="c68e-838c-5a9c-4191" name="Burst Cannon + Missile Pod" type="upgrade" hidden="false" collective="false" import="true">
-              <entryLinks>
-                <entryLink id="92b9-a996-b8e6-6dfb" name="Burst Cannon" targetId="e2a0-7335-da0c-777f" type="selectionEntry" hidden="false" collective="false" import="true">
-                  <constraints>
-                    <constraint id="7b7f-4a3d-e59c-07cc" type="min" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                    <constraint id="0604-57a5-34d5-d133" type="max" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                  </constraints>
-                </entryLink>
-                <entryLink id="a222-0d12-0d87-ca61" name="Missile Pod" targetId="db7b-7445-6c78-1bc5" type="selectionEntry" hidden="false" collective="false" import="true">
-                  <constraints>
-                    <constraint id="2426-4c3f-ae70-a9ca" type="min" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                    <constraint id="1303-9f75-f0b1-abe7" type="max" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                  </constraints>
-                </entryLink>
-              </entryLinks>
-            </selectionEntry>
-            <selectionEntry id="e58c-e29a-5181-5c94" name="Burst Cannon + Plasma Rifle" type="upgrade" hidden="false" collective="false" import="true">
-              <entryLinks>
-                <entryLink id="4db2-abd9-dc55-ec26" name="Burst Cannon" targetId="e2a0-7335-da0c-777f" type="selectionEntry" hidden="false" collective="false" import="true">
-                  <constraints>
-                    <constraint id="160b-9c6a-39f5-a94a" type="min" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                    <constraint id="9725-ce31-7193-829a" type="max" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                  </constraints>
-                </entryLink>
-                <entryLink id="bea3-af14-7d63-c808" name="Plasma Rifle" targetId="bc8e-0315-d1c2-ee18" type="selectionEntry" hidden="false" collective="false" import="true">
-                  <constraints>
-                    <constraint id="8a0d-3291-ce3c-527d" type="min" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                    <constraint id="0087-98e3-b282-f3e3" type="max" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                  </constraints>
-                </entryLink>
-              </entryLinks>
-            </selectionEntry>
-            <selectionEntry id="774e-8558-9044-9e34" name="Burst Cannon + Fusion Blaster" type="upgrade" hidden="false" collective="false" import="true">
-              <entryLinks>
-                <entryLink id="488d-8141-d683-6000" name="Burst Cannon" targetId="e2a0-7335-da0c-777f" type="selectionEntry" hidden="false" collective="false" import="true">
-                  <constraints>
-                    <constraint id="a894-9424-327e-398d" type="min" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                    <constraint id="bb8a-077d-5a3c-50d3" type="max" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                  </constraints>
-                </entryLink>
-                <entryLink id="cd63-781b-4505-898a" name="Fusion Blaster" targetId="2ddc-ab79-3996-41c7" type="selectionEntry" hidden="false" collective="false" import="true">
-                  <constraints>
-                    <constraint id="0933-2714-05c1-b416" type="min" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                    <constraint id="bd77-8d50-c895-43a0" type="max" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                  </constraints>
-                </entryLink>
-              </entryLinks>
-            </selectionEntry>
-            <selectionEntry id="5c06-d282-e56e-a0a9" name="2x Flamer" type="upgrade" hidden="false" collective="false" import="true">
-              <entryLinks>
-                <entryLink id="756e-98cc-51e3-4da3" name="Flamer" targetId="e205-42c7-01aa-775b" type="selectionEntry" hidden="false" collective="false" import="true">
-                  <constraints>
-                    <constraint id="cfb2-ba2b-e045-9fe0" type="min" value="2" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                    <constraint id="8e67-5ba6-d61a-d3d3" type="max" value="2" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                  </constraints>
-                </entryLink>
-              </entryLinks>
-            </selectionEntry>
-            <selectionEntry id="1207-0e33-95a4-e79e" name="Flamer + Missile Pod" type="upgrade" hidden="false" collective="false" import="true">
-              <entryLinks>
-                <entryLink id="9e18-261d-1cd1-c98c" name="Flamer" targetId="e205-42c7-01aa-775b" type="selectionEntry" hidden="false" collective="false" import="true">
-                  <constraints>
-                    <constraint id="48c5-6db0-61c1-ee53" type="min" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                    <constraint id="b725-35d5-399c-7cae" type="max" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                  </constraints>
-                </entryLink>
-                <entryLink id="b8ee-2a69-9c20-8249" name="Missile Pod" targetId="db7b-7445-6c78-1bc5" type="selectionEntry" hidden="false" collective="false" import="true">
-                  <constraints>
-                    <constraint id="aba0-01a2-cdf1-408c" type="min" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                    <constraint id="858d-53df-50c9-e407" type="max" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                  </constraints>
-                </entryLink>
-              </entryLinks>
-            </selectionEntry>
-            <selectionEntry id="08d5-8f88-c663-d4e8" name="Flamer + Plasma Rifle" type="upgrade" hidden="false" collective="false" import="true">
-              <entryLinks>
-                <entryLink id="d134-b237-e847-79fc" name="Flamer" targetId="e205-42c7-01aa-775b" type="selectionEntry" hidden="false" collective="false" import="true">
-                  <constraints>
-                    <constraint id="0a72-5ef2-c220-16f1" type="min" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                    <constraint id="099d-08a8-6d9f-4105" type="max" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                  </constraints>
-                </entryLink>
-                <entryLink id="3ac7-8b07-86b6-69a5" name="Plasma Rifle" targetId="bc8e-0315-d1c2-ee18" type="selectionEntry" hidden="false" collective="false" import="true">
-                  <constraints>
-                    <constraint id="6cd9-71b7-8ba8-cac3" type="min" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                    <constraint id="fcaf-1596-6968-7a3a" type="max" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                  </constraints>
-                </entryLink>
-              </entryLinks>
-            </selectionEntry>
-            <selectionEntry id="3da2-1dc9-05da-c899" name="Flamer + Fusion Blaster" type="upgrade" hidden="false" collective="false" import="true">
-              <entryLinks>
-                <entryLink id="e418-e023-2004-0d07" name="Flamer" targetId="e205-42c7-01aa-775b" type="selectionEntry" hidden="false" collective="false" import="true">
-                  <constraints>
-                    <constraint id="e9a9-e238-9435-afc1" type="min" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                    <constraint id="067b-1552-12f9-1d91" type="max" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                  </constraints>
-                </entryLink>
-                <entryLink id="30d7-db04-37f0-51a5" name="Fusion Blaster" targetId="2ddc-ab79-3996-41c7" type="selectionEntry" hidden="false" collective="false" import="true">
-                  <constraints>
-                    <constraint id="f739-b580-3d87-722b" type="min" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                    <constraint id="afde-d3c0-b99b-8684" type="max" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                  </constraints>
-                </entryLink>
-              </entryLinks>
-            </selectionEntry>
-            <selectionEntry id="648b-0b2e-1c12-602d" name="2x Missile Pod" type="upgrade" hidden="false" collective="false" import="true">
-              <entryLinks>
-                <entryLink id="a1af-a2b3-b55f-ad07" name="Missile Pod" targetId="db7b-7445-6c78-1bc5" type="selectionEntry" hidden="false" collective="false" import="true">
-                  <constraints>
-                    <constraint id="b649-d4d1-a8bf-357a" type="min" value="2" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                    <constraint id="033e-76e6-05ec-fb31" type="max" value="2" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                  </constraints>
-                </entryLink>
-              </entryLinks>
-            </selectionEntry>
-            <selectionEntry id="4754-2428-d46c-ef81" name="Missile Pod + Plasma Rifle" type="upgrade" hidden="false" collective="false" import="true">
-              <entryLinks>
-                <entryLink id="4bb3-49b2-ed99-8e48" name="Missile Pod" targetId="db7b-7445-6c78-1bc5" type="selectionEntry" hidden="false" collective="false" import="true">
-                  <constraints>
-                    <constraint id="1210-dc30-481a-f0e1" type="min" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                    <constraint id="a273-7143-2d65-2160" type="max" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                  </constraints>
-                </entryLink>
-                <entryLink id="4be0-14e7-5c20-e1c4" name="Plasma Rifle" targetId="bc8e-0315-d1c2-ee18" type="selectionEntry" hidden="false" collective="false" import="true">
-                  <constraints>
-                    <constraint id="8647-50bc-a9ec-5de3" type="min" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                    <constraint id="6c7d-6aa3-ac3d-b34e" type="max" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                  </constraints>
-                </entryLink>
-              </entryLinks>
-            </selectionEntry>
-            <selectionEntry id="8fe8-186f-1b1b-56d5" name="Missile Pod + Fusion Blaster" type="upgrade" hidden="false" collective="false" import="true">
-              <entryLinks>
-                <entryLink id="b5ba-43f2-1a65-6894" name="Missile Pod" targetId="db7b-7445-6c78-1bc5" type="selectionEntry" hidden="false" collective="false" import="true">
-                  <constraints>
-                    <constraint id="9cdb-a13c-d08b-84ce" type="min" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                    <constraint id="91a9-497c-0503-953a" type="max" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                  </constraints>
-                </entryLink>
-                <entryLink id="98c2-8ba1-1490-a1dc" name="Fusion Blaster" targetId="2ddc-ab79-3996-41c7" type="selectionEntry" hidden="false" collective="false" import="true">
-                  <constraints>
-                    <constraint id="bc79-12b8-b1ae-3be8" type="min" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                    <constraint id="7201-c630-21fa-6022" type="max" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                  </constraints>
-                </entryLink>
-              </entryLinks>
-            </selectionEntry>
-            <selectionEntry id="80fd-e6cf-92eb-aefc" name="2x Plasma Rifle" type="upgrade" hidden="false" collective="false" import="true">
-              <entryLinks>
-                <entryLink id="a6e3-2b1f-0f72-fd67" name="Plasma Rifle" targetId="bc8e-0315-d1c2-ee18" type="selectionEntry" hidden="false" collective="false" import="true">
-                  <constraints>
-                    <constraint id="2f42-b815-c9d9-90b9" type="min" value="2" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                    <constraint id="5627-aa2b-6307-57bf" type="max" value="2" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                  </constraints>
-                </entryLink>
-              </entryLinks>
-            </selectionEntry>
-            <selectionEntry id="b9b9-2241-9727-8145" name="Plasma Rifle + Fusion Blaster" type="upgrade" hidden="false" collective="false" import="true">
-              <entryLinks>
-                <entryLink id="125e-7947-4ab5-bebb" name="Plasma Rifle" targetId="bc8e-0315-d1c2-ee18" type="selectionEntry" hidden="false" collective="false" import="true">
-                  <constraints>
-                    <constraint id="e449-976c-f639-e2e9" type="min" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                    <constraint id="58b1-8e01-492b-69b1" type="max" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                  </constraints>
-                </entryLink>
-                <entryLink id="8870-d0f7-3f25-b291" name="Fusion Blaster" targetId="2ddc-ab79-3996-41c7" type="selectionEntry" hidden="false" collective="false" import="true">
-                  <constraints>
-                    <constraint id="5341-eec3-81f8-8226" type="min" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                    <constraint id="bd41-5603-5bcc-1eff" type="max" value="1" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                  </constraints>
-                </entryLink>
-              </entryLinks>
-            </selectionEntry>
-            <selectionEntry id="a20e-5e31-74e8-9d8a" name="2x Fusion Blaster" type="upgrade" hidden="false" collective="false" import="true">
-              <entryLinks>
-                <entryLink id="2386-40ac-9ded-28a1" name="Fusion Blaster" targetId="2ddc-ab79-3996-41c7" type="selectionEntry" hidden="false" collective="false" import="true">
-                  <constraints>
-                    <constraint id="b731-bff2-4d8f-71a4" type="min" value="2" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                    <constraint id="48c5-4675-b5fa-32d7" type="max" value="2" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
-                  </constraints>
-                </entryLink>
-              </entryLinks>
-            </selectionEntry>
-          </selectionEntries>
+          <entryLinks>
+            <entryLink id="4b14-9640-3f6c-a8a6" name="Burst Cannon" targetId="e2a0-7335-da0c-777f" type="selectionEntry" hidden="false" collective="false" import="true" />
+            <entryLink id="8e5e-099c-0943-fb2d" name="Flamer" targetId="e205-42c7-01aa-775b" type="selectionEntry" hidden="false" collective="false" import="true" />
+            <entryLink id="e587-7239-40cf-2e82" name="Missile Pod" targetId="db7b-7445-6c78-1bc5" type="selectionEntry" hidden="false" collective="false" import="true" />
+            <entryLink id="4387-9c7d-b9cd-be98" name="Plasma Rifle" targetId="bc8e-0315-d1c2-ee18" type="selectionEntry" hidden="false" collective="false" import="true" />
+            <entryLink id="7b3c-2e3d-8a93-8888" name="Fusion Blaster" targetId="2ddc-ab79-3996-41c7" type="selectionEntry" hidden="false" collective="false" import="true" />
+          </entryLinks>
         </selectionEntryGroup>
-        <selectionEntryGroup id="7335-13c7-c267-c0ae" name="Crisis Shas'ui: Optional Flechette Pod / Velocity Tracker / Target Lock / Shield Generator / Iridium Armor / Early Warning Override / Counterfire Defence System / Drone Controller" hidden="false" collective="false" import="true">
+        <selectionEntryGroup id="7335-13c7-c267-c0ae" name="Crisis Shas'ui: Optional Burst Cannon / Flamer / Missile Pod / Plasma Rifle / Fusion Blaster" hidden="false" collective="false" import="true">
           <constraints>
             <constraint id="425f-2b4c-a6f2-90c8" type="max" value="2" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
           </constraints>
           <entryLinks>
-            <entryLink id="b14f-02ce-dbce-d7f4" name="Flechette Pod" targetId="2852-a030-2ef3-09b2" type="selectionEntry" hidden="false" collective="false" import="true" />
-            <entryLink id="ca54-3f0c-8796-3a44" name="Velocity Tracker" targetId="dbc1-f5fc-242a-5b4f" type="selectionEntry" hidden="false" collective="false" import="true" />
-            <entryLink id="abdc-60fb-c11b-a025" name="Target Lock" targetId="171e-c0fd-5b75-7e76" type="selectionEntry" hidden="false" collective="false" import="true" />
-            <entryLink id="69e7-a6f9-3b17-cbe4" name="Shield Generator" targetId="4077-966a-0ba2-33aa" type="selectionEntry" hidden="false" collective="false" import="true" />
-            <entryLink id="20eb-3454-ca18-dba7" name="Iridium Armor" targetId="0e7b-928d-f54f-371e" type="selectionEntry" hidden="false" collective="false" import="true" />
-            <entryLink id="33e7-89d7-522d-7c3a" name="Early Warning Override" targetId="97e7-4e34-b023-0816" type="selectionEntry" hidden="false" collective="false" import="true" />
-            <entryLink id="5dc6-3d48-fa71-e935" name="Counterfire Defence System" targetId="aa3d-5e0c-6c75-660b" type="selectionEntry" hidden="false" collective="false" import="true" />
-            <entryLink id="10c5-cb53-6364-8f62" name="Drone Controller" targetId="c729-6262-8b21-6a30" type="selectionEntry" hidden="false" collective="false" import="true" />
+            <entryLink id="cefd-70f0-d057-d795" name="Burst Cannon" targetId="e2a0-7335-da0c-777f" type="selectionEntry" hidden="false" collective="false" import="true" />
+            <entryLink id="9d11-6dc0-cdad-5156" name="Flamer" targetId="e205-42c7-01aa-775b" type="selectionEntry" hidden="false" collective="false" import="true" />
+            <entryLink id="e240-2c83-f908-6df3" name="Missile Pod" targetId="db7b-7445-6c78-1bc5" type="selectionEntry" hidden="false" collective="false" import="true" />
+            <entryLink id="1c4b-6c3b-ab97-c5b4" name="Plasma Rifle" targetId="bc8e-0315-d1c2-ee18" type="selectionEntry" hidden="false" collective="false" import="true" />
+            <entryLink id="5452-1dfb-8d3a-2fd8" name="Fusion Blaster" targetId="2ddc-ab79-3996-41c7" type="selectionEntry" hidden="false" collective="false" import="true" />
+          </entryLinks>
+        </selectionEntryGroup>
+        <selectionEntryGroup id="1f66-3f55-2fd6-41a8" name="Crisis Shas'ui: Optional Flechette Pod / Velocity Tracker / Target Lock / Shield Generator / Iridium Armor / Early Warning Override / Counterfire Defence System / Drone Controller" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="dd63-b52d-0c7f-b0b5" type="max" value="2" field="selections" scope="parent" shared="true" includeChildSelections="false" includeChildForces="false" />
+          </constraints>
+          <entryLinks>
+            <entryLink id="7058-34e7-3efa-b22b" name="Flechette Pod" targetId="2852-a030-2ef3-09b2" type="selectionEntry" hidden="false" collective="false" import="true" />
+            <entryLink id="f039-4409-4e06-ba22" name="Velocity Tracker" targetId="dbc1-f5fc-242a-5b4f" type="selectionEntry" hidden="false" collective="false" import="true" />
+            <entryLink id="4ddd-5a88-d4e0-e86d" name="Target Lock" targetId="171e-c0fd-5b75-7e76" type="selectionEntry" hidden="false" collective="false" import="true" />
+            <entryLink id="b6ce-f117-8ea1-402e" name="Shield Generator" targetId="4077-966a-0ba2-33aa" type="selectionEntry" hidden="false" collective="false" import="true" />
+            <entryLink id="f310-4c5f-96d3-a3d4" name="Iridium Armor" targetId="0e7b-928d-f54f-371e" type="selectionEntry" hidden="false" collective="false" import="true" />
+            <entryLink id="0861-8aa1-0c1f-30aa" name="Early Warning Override" targetId="97e7-4e34-b023-0816" type="selectionEntry" hidden="false" collective="false" import="true" />
+            <entryLink id="d50e-ac29-13d7-a12b" name="Counterfire Defence System" targetId="aa3d-5e0c-6c75-660b" type="selectionEntry" hidden="false" collective="false" import="true" />
+            <entryLink id="78c0-396a-551a-34f2" name="Drone Controller" targetId="c729-6262-8b21-6a30" type="selectionEntry" hidden="false" collective="false" import="true" />
           </entryLinks>
         </selectionEntryGroup>
       </selectionEntryGroups>
@@ -10187,7 +9802,7 @@ Precision of the Patient Hunter: Ranged weapons equipped have the Sustained Hits
       <description>If this model performed a ranged attack in its Shooting Phase and it is not in engagement range, in the next Combat Phase can perform a movement up to 6”. Can not get in engagement range.</description>
     </rule>
     <rule id="f12e-6761-e74a-3ad5" name="Way Of The Blade" hidden="false">
-      <description>When this model is your Warlord, Improve Battlesuit Weapon Skill (WS)  by 1. Additionally, improve the AP of Battlesuit Fists by 1, and Fusion Blades are no longer restricted as Prototype systems (no limit of 1 per army).</description>
+      <description>When this model is your Warlord, improve the Weapon Skill (WS) of other Battlesuit models by 1. Additionally, improve the AP of Battlesuit Fists by 1, and Fusion Blades are no longer restricted as Prototype systems (no limit of 1 per army).</description>
     </rule>
     <rule id="8120-c716-db18-f30e" name="Farsight Enclave" hidden="false">
       <description>If this model is in your army, you can not add any Ethereals.</description>

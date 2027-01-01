@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<gameSystem id="2868-31c0-010f-bc6d" name="Warhammer 40k Homebrew" battleScribeVersion="2.03" xmlns="http://www.battlescribe.net/schema/gameSystemSchema" revision="1">
+<gameSystem id="2868-31c0-010f-bc6d" name="Warhammer 40k Homebrew" battleScribeVersion="2.03" xmlns="http://www.battlescribe.net/schema/gameSystemSchema" revision="2">
   <costTypes>
     <costType id="8be9-6e07-eb49-b892" name="pts" defaultCostLimit="-1" hidden="false" />
   </costTypes>
@@ -261,7 +261,7 @@
       <description>In the Shooting Phase, one model per unit may use a Grenade type weapon instead of other eligible weapons.</description>
     </rule>
     <rule id="437c-f2ad-0e00-5841" name="Hazardous" hidden="false">
-      <description>After a model shoots a Hazardous weapon, roll a d6. On a 1 the weapon overheats and damages the wielder. If the wielder has the Infantry keyword, the shooting model is slain. If the wielder has the Vehicle or Monster keyword, it suffers 3 damages.</description>
+      <description>After a model shoots a Hazardous weapon, roll a d6. On a 1 the weapon overheats and damages the wielder. If the wielder has the Infantry keyword, it suffers d3 damages. If the wielder has the Vehicle or Monster keyword, it suffers 3 damages.</description>
     </rule>
     <rule id="cf4f-5ed9-d72d-05d4" name="Heavy" hidden="false">
       <description>If the unit did not Remain Stationary in the previous Movement Phase, it suffers a -1 to the hit roll when attacking with this weapon. Vehicles and Monsters ignore the Heavy rule.</description>
